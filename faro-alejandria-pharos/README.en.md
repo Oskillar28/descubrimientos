@@ -9,6 +9,10 @@
 
 > 📄 **Full study in PDF (24 pages):** [Lighthouse_of_Alexandria_Study.pdf](Lighthouse_of_Alexandria_Study.pdf) · [Spanish version](Estudio_Faro_de_Alejandria.pdf)
 
+> 🎬 **Video summary (5 min):** click the image to watch it in your browser · [download MP4](video/Video_Lighthouse_of_Alexandria_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/faro-alejandria-pharos/video/)
+>
+> [![Watch the video summary of the study](video/miniatura_en.jpg)](https://oskillar28.github.io/descubrimientos/faro-alejandria-pharos/video/#en)
+
 > 📚 **Series of studies on shipwrecks and underwater archaeology** by the same author:
 > [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · **Lighthouse of Alexandria (Pharos)** (this study)
 

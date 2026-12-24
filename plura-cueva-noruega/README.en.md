@@ -14,6 +14,10 @@
 
 > 📄 **Full study in PDF (17 pages):** [Plura_Cave_Norway_Study.pdf](Plura_Cave_Norway_Study.pdf) · [Spanish version](Estudio_Cueva_Plura_Noruega.pdf)
 
+> 🎬 **Video summary (4 min):** click the image to watch it in your browser · [download MP4](video/Video_Plura_Cave_Norway_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/plura-cueva-noruega/video/)
+>
+> [![Watch the video summary of the study](video/miniatura_en.jpg)](https://oskillar28.github.io/descubrimientos/plura-cueva-noruega/video/#en)
+
 ![The Plura river in the Plurdalen valley](https://commons.wikimedia.org/wiki/Special:FilePath/Plura_G.JPG?width=1280)
 *The Plura river running through the Plurdalen valley (Rana, Nordland, Norway), July 2007. Beneath this valley lies the deepest flooded cave in Northern Europe. Photo: Sandivas, CC BY-SA 3.0, via Wikimedia Commons.*
 

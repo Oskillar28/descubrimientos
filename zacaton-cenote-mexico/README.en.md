@@ -9,6 +9,10 @@
 
 > 📄 **Full study in PDF (16 pages):** [Zacaton_Sheck_Exley_Study.pdf](Zacaton_Sheck_Exley_Study.pdf) · [Spanish version](Estudio_Zacaton_Sheck_Exley.pdf)
 
+> 🎬 **Video summary (4 min):** click the image to watch it in your browser · [download MP4](video/Video_Zacaton_Sheck_Exley_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/zacaton-cenote-mexico/video/)
+>
+> [![Watch the video summary of the study](video/miniatura_en.jpg)](https://oskillar28.github.io/descubrimientos/zacaton-cenote-mexico/video/#en)
+
 > ⚠️ **A note of respect.** This study deals with the real death of Sheck Exley in 1994. It contains no photographs of his body or of the recovery. The aim is to understand **what Zacatón is and why it is so dangerous**.
 
 > 📚 **Series of studies on diving accidents** by the same author:

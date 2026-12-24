@@ -9,6 +9,10 @@
 
 > 📄 **Full study in PDF (19 pages):** [Britannic_Carl_Spencer_Study.pdf](Britannic_Carl_Spencer_Study.pdf) · [Spanish version](Estudio_Britannic_Carl_Spencer.pdf)
 
+> 🎬 **Video summary (5 min):** click the image to watch it in your browser · [download MP4](video/Video_Britannic_Carl_Spencer_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/britannic-carl-spencer/video/)
+>
+> [![Watch the video summary of the study](video/miniatura_en.jpg)](https://oskillar28.github.io/descubrimientos/britannic-carl-spencer/video/#en)
+
 > ⚠️ **A note of respect.** This study deals with the real death of Carl Spencer (2009) and, more briefly, those of Tim Saville and Vincent Hong (2019). Their families may read it. It contains no images of their bodies and does not set out to blame anyone. Anything not confirmed by an official source is presented as a **hypothesis**, with a confidence level (0–1).
 
 > 📚 **Series of studies on diving accidents** by the same author:

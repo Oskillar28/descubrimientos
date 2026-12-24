@@ -9,6 +9,10 @@
 
 > 📄 **Estudio completo en PDF (17 páginas):** [Estudio_Agnes_Milowka_Tank_Cave.pdf](Estudio_Agnes_Milowka_Tank_Cave.pdf) · [versión en inglés](Agnes_Milowka_Tank_Cave_Study.pdf)
 
+> 🎬 **Vídeo resumen (5 min):** pulsa la imagen para verlo en el navegador · [descargar MP4](video/Video_Agnes_Milowka_Tank_Cave_ES.mp4) · [English version](https://oskillar28.github.io/descubrimientos/agnes-milowka-tank-cave/video/#en)
+>
+> [![Ver el vídeo resumen del estudio](video/miniatura_es.jpg)](https://oskillar28.github.io/descubrimientos/agnes-milowka-tank-cave/video/)
+
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:
 > [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · **Tank Cave (Agnes Milowka, 2011)** (este estudio) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
 

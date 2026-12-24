@@ -9,6 +9,10 @@
 
 > 📄 **Full study in PDF (24 pages):** [Study_Vaavu_Cave_Maldives.pdf](Study_Vaavu_Cave_Maldives.pdf) · [Spanish version](Estudio_Cueva_Vaavu_Maldivas.pdf)
 
+> 🎬 **Video summary (4 min):** click the image to watch it in your browser · [download MP4](video/Video_Vaavu_Cave_Maldives_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/cueva-vaavu-maldivas/video/)
+>
+> [![Watch the video summary of the study](video/miniatura_en.jpg)](https://oskillar28.github.io/descubrimientos/cueva-vaavu-maldivas/video/#en)
+
 > ⚠️ **A note of respect.** This study deals with the real deaths of six people: five Italian divers and a Maldivian military diver who died trying to recover them. Their families may read it. It contains no photographs of the victims or images of their bodies, and it does not set out to blame anyone. The aim is to understand **what may have happened** and **how accidents like this can be prevented**.
 
 > 🔎 **The official investigation is still open.** Neither the Maldives nor the Rome prosecutors have published conclusions. Everything not confirmed by an official source appears here as a **hypothesis**, with its origin and a confidence level (0–1). If you spot an error or something that has changed, please open an *issue* in this repository and I will correct it.

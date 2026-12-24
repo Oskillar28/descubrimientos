@@ -9,6 +9,10 @@
 
 > 📄 **Estudio completo en PDF (24 páginas):** [Estudio_Cueva_Vaavu_Maldivas.pdf](Estudio_Cueva_Vaavu_Maldivas.pdf) · [versión en inglés](Study_Vaavu_Cave_Maldives.pdf)
 
+> 🎬 **Vídeo resumen (4 min):** pulsa la imagen para verlo en el navegador · [descargar MP4](video/Video_Cueva_Vaavu_Maldivas_ES.mp4) · [English version](https://oskillar28.github.io/descubrimientos/cueva-vaavu-maldivas/video/#en)
+>
+> [![Ver el vídeo resumen del estudio](video/miniatura_es.jpg)](https://oskillar28.github.io/descubrimientos/cueva-vaavu-maldivas/video/)
+
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de seis personas: cinco buceadores italianos y un buzo militar maldivo que murió intentando recuperarlos. Sus familias pueden leerlo. No incluye fotografías de las víctimas ni imágenes de sus cuerpos, y no pretende señalar culpables. El objetivo es entender **qué pudo ocurrir** y **cómo se pueden evitar** accidentes así.
 
 > 🔎 **La investigación oficial sigue abierta.** Ni Maldivas ni la fiscalía de Roma han publicado conclusiones. Todo lo que no está confirmado por una fuente oficial aparece aquí como **hipótesis**, con su origen y un nivel de confianza (0–1). Si detectas un error o un dato que haya cambiado, abre un *issue* en este repositorio y lo corregiré.

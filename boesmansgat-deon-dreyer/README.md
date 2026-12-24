@@ -9,6 +9,10 @@
 
 > 📄 **Estudio completo en PDF (15 páginas):** [Estudio_Deon_Dreyer_Boesmansgat.pdf](Estudio_Deon_Dreyer_Boesmansgat.pdf) · [versión en inglés](Deon_Dreyer_Boesmansgat_Study.pdf)
 
+> 🎬 **Vídeo resumen (4 min):** pulsa la imagen para verlo en el navegador · [descargar MP4](video/Video_Deon_Dreyer_Boesmansgat_ES.mp4) · [English version](https://oskillar28.github.io/descubrimientos/boesmansgat-deon-dreyer/video/#en)
+>
+> [![Ver el vídeo resumen del estudio](video/miniatura_es.jpg)](https://oskillar28.github.io/descubrimientos/boesmansgat-deon-dreyer/video/)
+
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de dos personas, un chico de 20 años y un piloto de 50, y el duelo de sus familias. No enlaza ni reproduce la grabación de la muerte de Dave Shaw y no incluye fotografías de los cuerpos. El objetivo es entender **por qué** ocurrió, para que no vuelva a ocurrir.
 
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:

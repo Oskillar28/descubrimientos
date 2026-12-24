@@ -9,6 +9,10 @@
 
 > 📄 **Estudio completo en PDF (16 páginas):** [Estudio_Zacaton_Sheck_Exley.pdf](Estudio_Zacaton_Sheck_Exley.pdf) · [versión en inglés](Zacaton_Sheck_Exley_Study.pdf)
 
+> 🎬 **Vídeo resumen (4 min):** pulsa la imagen para verlo en el navegador · [descargar MP4](video/Video_Zacaton_Sheck_Exley_ES.mp4) · [English version](https://oskillar28.github.io/descubrimientos/zacaton-cenote-mexico/video/#en)
+>
+> [![Ver el vídeo resumen del estudio](video/miniatura_es.jpg)](https://oskillar28.github.io/descubrimientos/zacaton-cenote-mexico/video/)
+
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de Sheck Exley en 1994. No incluye fotografías de su cuerpo ni de la recuperación. El objetivo es entender **qué es el Zacatón y por qué es tan peligroso**.
 
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:
