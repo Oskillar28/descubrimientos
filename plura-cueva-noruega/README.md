@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Noviembre 2026 · Actualizado: diciembre de 2026
 > Elaborado a partir de fuentes públicas contrastadas y de cálculos propios.
 
 > 📄 **Estudio completo en PDF (17 páginas):** [Estudio_Cueva_Plura_Noruega.pdf](Estudio_Cueva_Plura_Noruega.pdf) · [versión en inglés](Plura_Cave_Norway_Study.pdf)

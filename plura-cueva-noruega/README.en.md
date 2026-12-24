@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Educational study** · Author: Óscar Ramírez Martín · November 2026
+> **Educational study** · Author: Óscar Ramírez Martín · November 2026 · Updated: December 2026
 > Based on cross-checked public sources and my own calculations.
 
 > 📚 **Series of studies on diving accidents** by the same author:
