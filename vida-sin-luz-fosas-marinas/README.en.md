@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · October 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · October 2026 · Updated: December 2026
 > A synthesis of published scientific literature, checked against the sources and prepared with the help of artificial intelligence. Every fact carries a confidence level.
 
 > 📄 **Full study in PDF (56 pages):** [life-without-light-ocean-trenches.pdf](life-without-light-ocean-trenches.pdf) · [Spanish version](vida-sin-luz-fosas-marinas.pdf)

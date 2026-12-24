@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Octubre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Octubre 2026 · Actualizado: diciembre de 2026
 > Síntesis de literatura científica publicada, contrastada con las fuentes y elaborada con ayuda de inteligencia artificial. Cada dato lleva un nivel de confianza.
 
 > 📄 **Estudio completo en PDF (56 páginas):** [vida-sin-luz-fosas-marinas.pdf](vida-sin-luz-fosas-marinas.pdf) · [versión en inglés](life-without-light-ocean-trenches.pdf)
