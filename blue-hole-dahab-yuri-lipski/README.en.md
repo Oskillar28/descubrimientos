@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en español](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín · October 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín · October 2026 · Updated: December 2026
 > Based on cross-checked public sources and the author's own calculations.
 
 > 📄 **Full study (extended edition, PDF):** [Study_Yuri_Lipski_Dahab_Blue_Hole.pdf](Study_Yuri_Lipski_Dahab_Blue_Hole.pdf). It also covers the geography of the Red Sea and the Gulf of Aqaba, Dahab's marine life, and a profile of Tarek Omar with his method for recovering bodies.

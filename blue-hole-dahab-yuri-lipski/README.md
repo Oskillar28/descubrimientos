@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Octubre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Octubre 2026 · Actualizado: diciembre de 2026
 > Elaborado a partir de fuentes públicas contrastadas y de cálculos propios.
 
 > 📄 **Estudio completo (edición ampliada, 32 páginas):** [Estudio_Yuri_Lipski_Blue_Hole_Dahab.pdf](Estudio_Yuri_Lipski_Blue_Hole_Dahab.pdf). Incluye además la geografía del mar Rojo y del golfo de Aqaba, la vida marina de Dahab y la biografía de Tarek Omar con su método de recuperación de cuerpos.
