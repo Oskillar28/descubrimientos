@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · November 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · November 2026 · Updated: December 2026
 > **Method:** cross-checking sources (CNRS press releases, scientific papers, archaeology magazines, the official website of Egypt's Ministry of Tourism and Antiquities, Wikipedia and its references, the press) + my own reasoning. Every block has a **confidence level** (0.0–1.0). At the end there is a **glossary**, a **fact-checking and originality** section and a **limitations** section.
 
 > 📄 **Full study in PDF (24 pages):** [Lighthouse_of_Alexandria_Study.pdf](Lighthouse_of_Alexandria_Study.pdf) · [Spanish version](Estudio_Faro_de_Alejandria.pdf)

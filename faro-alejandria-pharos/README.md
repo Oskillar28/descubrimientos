@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026 · Actualizado: diciembre de 2026
 > **Método:** contraste de fuentes (comunicados del CNRS, artículos científicos, revistas de arqueología, web oficial del Ministerio de Turismo y Antigüedades de Egipto, Wikipedia con sus referencias, prensa) + razonamiento propio. Cada bloque lleva un **nivel de confianza** (0,0–1,0). Al final hay un **glosario**, una sección de **verificación de datos y de originalidad** y otra de **limitaciones**.
 
 > 📄 **Estudio completo en PDF (24 páginas):** [Estudio_Faro_de_Alejandria.pdf](Estudio_Faro_de_Alejandria.pdf) · [versión en inglés](Lighthouse_of_Alexandria_Study.pdf)
