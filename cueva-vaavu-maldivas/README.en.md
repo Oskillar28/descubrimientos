@@ -7,14 +7,14 @@
 > **Popular-science study** · Author: Óscar Ramírez Martín, a recreational diver researching the case · October 2026 (revised November 2026)
 > I am not an expert in technical or cave diving. This work brings together cross-checked public sources and my own calculations using standard formulas, and states at each point what is confirmed and what is not.
 
-> 📄 **PDF version:** [Study_Vaavu_Cave_Maldives.pdf](Study_Vaavu_Cave_Maldives.pdf)
+> 📄 **Full study in PDF (24 pages):** [Study_Vaavu_Cave_Maldives.pdf](Study_Vaavu_Cave_Maldives.pdf) · [Spanish version](Estudio_Cueva_Vaavu_Maldivas.pdf)
 
 > ⚠️ **A note of respect.** This study deals with the real deaths of six people: five Italian divers and a Maldivian military diver who died trying to recover them. Their families may read it. It contains no photographs of the victims or images of their bodies, and it does not set out to blame anyone. The aim is to understand **what may have happened** and **how accidents like this can be prevented**.
 
 > 🔎 **The official investigation is still open.** Neither the Maldives nor the Rome prosecutors have published conclusions. Everything not confirmed by an official source appears here as a **hypothesis**, with its origin and a confidence level (0–1). If you spot an error or something that has changed, please open an *issue* in this repository and I will correct it.
 
 > 📚 **Series of studies on diving accidents** by the same author:
-> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Plura cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · **Vaavu cave (Maldives, 2026)** (this study)
+> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Plura Cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · **Vaavu Cave (Maldives, 2026)** (this study)
 
 ![Felidhoo, capital of Vaavu Atoll](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Felidhoo%2C_Maldives_%28Unsplash%29.jpg/1280px-Felidhoo%2C_Maldives_%28Unsplash%29.jpg)
 *Felidhoo, the capital of Vaavu Atoll, surrounded by reef and turquoise lagoon. The cave where the accident happened is about 14 km to the north. Photo: Ahmed Saffu, CC0, via Wikimedia Commons.*

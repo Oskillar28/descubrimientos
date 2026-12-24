@@ -7,12 +7,15 @@
 > **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Noviembre 2026
 > No soy experto en buceo técnico ni en cuevas. Este trabajo reúne fuentes públicas contrastadas y cálculos propios con fórmulas estándar, y señala en cada punto qué está confirmado y qué no.
 
-> 📄 **Versión PDF:** [Estudio_Zacaton_Sheck_Exley.pdf](Estudio_Zacaton_Sheck_Exley.pdf)
+> 📄 **Estudio completo en PDF (16 páginas):** [Estudio_Zacaton_Sheck_Exley.pdf](Estudio_Zacaton_Sheck_Exley.pdf) · [versión en inglés](Zacaton_Sheck_Exley_Study.pdf)
 
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de Sheck Exley en 1994. No incluye fotografías de su cuerpo ni de la recuperación. El objetivo es entender **qué es el Zacatón y por qué es tan peligroso**.
 
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:
-> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · **Zacatón (Sheck Exley, 1994)** (este estudio) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · **Zacatón (Sheck Exley, 1994)** (este estudio) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+
+![Corte esquemático del Zacatón](figs/corte_zacaton.png)
+*Corte esquemático del Zacatón con la profundidad medida por DEPTHX y las inmersiones más profundas. Ilustración propia (escala vertical aproximada).*
 
 ---
 
@@ -36,6 +39,7 @@
 16. [Conclusiones](#16-conclusiones)
 17. [Metodología y nivel de confianza](#17-metodología-límites-y-nivel-de-confianza)
 18. [Fuentes](#18-fuentes)
+19. [Créditos de las imágenes](#19-créditos-de-las-imágenes)
 
 ---
 
@@ -189,6 +193,9 @@ Pruebas que lo apoyan:
 | 13 | 2000 | Bowden, Kristovich, Hunt, Gary | Inmersiones científicas y de entrenamiento | Varios | ✅ |
 | 14 | 2007 | **Robot DEPTHX** (sin personas) | **318–319 m**, el fondo | — | ✅ Unas 50 inmersiones del robot en total, según LiveScience |
 
+![Inmersiones documentadas en el Zacatón](figs/inmersiones.png)
+*Profundidad de cada inmersión documentada. Solo el robot DEPTHX ha llegado al fondo. Ilustración propia.*
+
 ### 6.1 Balance
 
 | | Número |
@@ -269,6 +276,9 @@ Presión en agua dulce a nivel del mar: *P ≈ 1,013 + 0,0979 × profundidad (m)
 | **Aire** · densidad | 31,2 g/L | 32,8 g/L | — |
 
 *Cálculo propio con la ecuación de los gases ideales. Mi ppO₂ de la mezcla de viaje (2,86 bar) coincide con la del informe médico (~2,9 atm), lo que valida el método. Para la narcosis, mi cálculo de profundidad equivalente da algo más que el informe (~92 m frente a 74 m) porque se usan convenciones distintas.*
+
+![Oxígeno y densidad de las mezclas a 268 m](figs/mezclas_268m.png)
+*La tabla anterior en gráfico: las dos mezclas de Exley superan los límites actuales de oxígeno o de densidad. Cálculo e ilustración propios.*
 
 ### 8.3 Qué significa
 
@@ -548,6 +558,18 @@ Otros:
 
 ---
 
-> **Licencia:** texto y diagramas propios bajo **CC BY-SA 4.0**.
+## 19. Créditos de las imágenes
+
+Este estudio no incrusta fotografías del lugar: se enlazan a su página original en la sección de fotos y vídeos, con su autor y licencia. Las figuras siguientes son de elaboración propia.
+
+| Imagen | Autor | Licencia | Origen |
+|---|---|---|---|
+| Corte esquemático del cenote (portada) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/corte_zacaton.png](figs/corte_zacaton.png) · [script](scripts/figuras.py) |
+| Gráfico de inmersiones (§6) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/inmersiones.png](figs/inmersiones.png) · [script](scripts/figuras.py) |
+| Mezclas de gas a 268 m (§8.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/mezclas_268m.png](figs/mezclas_268m.png) · [script](scripts/figuras.py) |
+
+---
+
+> **Licencia:** texto, diagramas y figuras propios bajo **CC BY-SA 4.0**.
 
 *En memoria de Sheck Exley (1949–1994).*

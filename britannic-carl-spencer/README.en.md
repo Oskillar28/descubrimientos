@@ -7,13 +7,15 @@
 > **Popular-science study** · Author: Óscar Ramírez Martín, an amateur diver researching the case · November 2026
 > I am not an expert in technical diving or deep wrecks. This work brings together cross-checked public sources and my own calculations with standard formulas, and says at each point what is confirmed and what is not.
 
-> 📄 **PDF version:** [Britannic_Carl_Spencer_Study.pdf](Britannic_Carl_Spencer_Study.pdf)
+> 📄 **Full study in PDF (19 pages):** [Britannic_Carl_Spencer_Study.pdf](Britannic_Carl_Spencer_Study.pdf) · [Spanish version](Estudio_Britannic_Carl_Spencer.pdf)
 
 > ⚠️ **A note of respect.** This study deals with the real death of Carl Spencer (2009) and, more briefly, those of Tim Saville and Vincent Hong (2019). Their families may read it. It contains no images of their bodies and does not set out to blame anyone. Anything not confirmed by an official source is presented as a **hypothesis**, with a confidence level (0–1).
 
 > 📚 **Series of studies on diving accidents** by the same author:
-> [Blue Hole, Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · **Britannic (Carl Spencer, 2009)** (this study) · [Plura cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
-> A follow-up to [RMS Titanic: from the shipyard to the abyss](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia).
+> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · **Britannic (Carl Spencer, 2009)** (this study) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Plura Cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu Cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+
+> 📚 **Series of studies on shipwrecks and underwater archaeology** by the same author:
+> [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · **HMHS Britannic (1916)** (this study) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · [Lighthouse of Alexandria (Pharos)](https://github.com/Oskillar28/descubrimientos/tree/main/faro-alejandria-pharos)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/1280px-HMHS_Britannic.jpg" width="760" alt="HMHS Britannic as a hospital ship">
@@ -42,6 +44,7 @@
 16. [Conclusions](#16-conclusions)
 17. [Method, limits and confidence](#17-method-limits-and-confidence)
 18. [Sources](#18-sources)
+19. [Image credits](#19-image-credits)
 
 ---
 
@@ -165,6 +168,9 @@ timeline
 | Record | The **largest sunken liner** in the world | Wikipedia |
 | Water | Very clear, but with **strong currents** (2–3 knots) | Sidetracked, DAN |
 
+![The wreck and the key depths](figs_en/pecio_profundidades.png)
+*Sketch of the wreck at ~120 m and the two key depths of Carl Spencer's last dive. Not to horizontal scale. Author's own illustration.*
+
 ### 4.1 Who controls the wreck
 
 - **Owner:** Simon Mills bought the legal title from the British government in **August 1996**, for about **£15,000** according to Mares. His aim, in his own words: to leave it as it is.
@@ -194,6 +200,9 @@ timeline
 | **6–13 May 2025** | **Simon Mills** with the Ministry of Culture (safety: Tzavelakos, Kovacs, Kohler) | First **recovery of objects**: the lookout bell, the port navigation lamp, binoculars, Turkish-bath tiles, a porcelain washbasin | Protothema, Euronews, Western Front Association |
 
 > 🧠 **Reasoning:** in 1999 GUE wrote that only three groups had been granted access to the wreck since 1975. Britannic is not a "tourist" wreck: every expedition needs permits, a moored boat and weeks of logistics. That is why they can be counted almost one by one, unlike the dives in a cenote such as Zacatón. *Confidence 0.7.*
+
+![Timeline of the expeditions](figs_en/cronologia_expediciones.png)
+*The milestones in the table above on a timeline (not to scale). Author's own illustration.*
 
 ---
 
@@ -321,6 +330,9 @@ Pressure in seawater: *P ≈ 1.013 + 0.1006 × depth (m)*.
 - At 37 m Spencer was breathing **~2.35 bar** of oxygen: almost **1.5 times** the accepted maximum. At that pressure the risk of a **seizure within minutes** is very high, all the more so with the effort, stress and accumulated CO₂ of a long emergency.
 
 *My own calculation in Python. Check on the method: with the same formula, the air in the 2016 bell at 90 m gives 2.11 bar, and Leigh Bishop writes that the ppO₂ there "exceeded 2.0". They match.*
+
+![Oxygen in air and in nitrox 50 by depth](figs_en/ppo2_nitrox50.png)
+*The table above as a chart: at ~37 m the cylinder labelled "air" gave ~2.35 bar of oxygen, far above the limits. Own calculation and illustration.*
 
 ### 9.3 The two versions fit together
 
@@ -663,6 +675,18 @@ Others (not checked one by one):
 - Mills, S. (2019). *Exploring the Britannic*. Adlard Coles.
 - Kohler, R. (2016). *Mystery of the Last Olympian: Titanic's Tragic Sister Britannic*.
 - Matsen, B. (2008). *Titanic's Last Secrets*.
+
+---
+
+## 19. Image credits
+
+Photographs come from **Wikimedia Commons**: their author and licence are given in each caption and in the photos, maps and videos section. The charts below are my own.
+
+| Image | Author | Licence | Source |
+|---|---|---|---|
+| Wreck and depths sketch (§4) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/pecio_profundidades.png](figs_en/pecio_profundidades.png) · [script](scripts/figuras.py) |
+| Expeditions timeline (§5) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/cronologia_expediciones.png](figs_en/cronologia_expediciones.png) · [script](scripts/figuras.py) |
+| ppO₂ of air and nitrox 50 (§9.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/ppo2_nitrox50.png](figs_en/ppo2_nitrox50.png) · [script](scripts/figuras.py) |
 
 ---
 

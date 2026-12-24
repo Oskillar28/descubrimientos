@@ -7,8 +7,10 @@
 > **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Noviembre 2026
 > Elaborado a partir de fuentes públicas contrastadas y de cálculos propios.
 
+> 📄 **Estudio completo en PDF (17 páginas):** [Estudio_Cueva_Plura_Noruega.pdf](Estudio_Cueva_Plura_Noruega.pdf) · [versión en inglés](Plura_Cave_Norway_Study.pdf)
+
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:
-> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · **Cueva de Plura (Noruega, 2014)** (este estudio) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · **Cueva de Plura (Noruega, 2014)** (este estudio) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
 
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de dos buceadores finlandeses. No incluye imágenes de las víctimas ni enlaces a las grabaciones de sus cámaras en el momento del accidente. El objetivo es entender **qué pasó**, **por qué** y **qué se aprendió**.
 
@@ -105,7 +107,7 @@ Los dos casos son opuestos y por eso se explican el uno al otro:
 
 ### 4.2 La estructura
 
-![Perfil esquemático de la travesía](figs/perfil_es.png)
+![Perfil esquemático de la travesía](figs/perfil.png)
 *Perfil esquemático de la travesía de 2014. No está a escala: es una reconstrucción aproximada a partir de las fuentes. Elaboración propia.*
 
 | Tramo | Qué hay | Profundidad |
@@ -149,7 +151,7 @@ timeline
     7 feb, 2 h : Se da la alarma. Los tres supervivientes, evacuados a cámara hiperbárica
 ```
 
-![Horas dentro del agua](figs/duraciones_es.png)
+![Horas dentro del agua](figs/duraciones.png)
 *Lo previsto frente a lo real. Datos de Helsingin Sanomat. Elaboración propia.*
 
 ### 5.1 Equipo 1: Grönqvist y Huotarinen
@@ -198,7 +200,7 @@ $$P_{\text{absoluta}} = 1 + \frac{\text{profundidad (m)}}{10}$$
 | Narcosis (profundidad equivalente) | Como una borrachera muy fuerte | Como estar a ~25 m |
 | Densidad del gas | **17,9 g/L** | **7,2 g/L** |
 
-![Gas respirado según la profundidad](figs/gases_es.png)
+![Gas respirado según la profundidad](figs/gases.png)
 *Presión parcial de oxígeno y densidad del gas para aire y para un trimix de ejemplo. La franja gris es la zona profunda de Plura. Cálculo propio.*
 
 Por eso se bucea con **trimix** (oxígeno + helio + nitrógeno) dentro de un ***rebreather***, que mantiene el oxígeno en un valor fijo y recicla el gas espirado. Pero fíjate en la gráfica de la derecha: **incluso con trimix, la densidad del gas a 130 m supera el límite recomendado** (5,2 g/L) y roza o pasa el máximo (6,2 g/L).
@@ -574,7 +576,7 @@ Un detalle curioso: se cree que **no hay peces** en la cueva, pero en una escena
 | Buceador con hilo guía | Ryan Cantey | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cave_diver_running_a_reel.jpg) |
 | Rebreather Inspiration | EMDX | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Plongee-RecycleurInspiration_20040221-153656.jpg) |
 | Miniatura del tráiler | Monami Agency / Juan Reina | © sus autores (enlace al vídeo oficial) | [YouTube](https://www.youtube.com/watch?v=mEDOeS782rc) |
-| Perfil, gráficas y esquemas (`figs/`) | Óscar Ramírez Martín | CC BY-SA 4.0 | Elaboración propia |
+| Perfil, gráficas y esquemas (`figs/`, `figs_en/`) | Óscar Ramírez Martín | CC BY-SA 4.0 | Elaboración propia |
 
 > **Licencia de este documento:** texto y gráficas propias bajo **CC BY-SA 4.0**. Cada fotografía conserva la licencia de su autor.
 

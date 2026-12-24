@@ -7,12 +7,16 @@
 > **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026
 > No soy arqueólogo ni biólogo marino. Este trabajo reúne fuentes públicas contrastadas (artículos científicos, prensa de buceo, Wikipedia y webs de proyectos), cálculos propios con fórmulas estándar y un razonamiento por partes. En cada punto indico qué está confirmado y con qué confianza (0–1).
 
+> 📄 **Estudio completo en PDF (23 páginas):** [Estudio_SS_Thistlegorm.pdf](Estudio_SS_Thistlegorm.pdf) · [versión en inglés](SS_Thistlegorm_Study.pdf)
+
 > ⚠️ **Nota de respeto.** El Thistlegorm es la tumba de **nueve hombres** que murieron el 6 de octubre de 1941. Este estudio no anima a tocar ni a llevarse nada del pecio.
 
-> 🎬 **Vídeo del estudio (7 min):** [oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/) · [versión en inglés (8 min)](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/en.html)
+> 🎬 **Vídeo resumen (7 min):** pulsa la imagen para verlo en el navegador · [descargar MP4](video/Thistlegorm_GitHub.mp4) · [English version](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/video/#en)
+>
+> [![Ver el vídeo resumen del estudio](video/portada.jpg)](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/video/)
 
-> 📚 **Serie de estudios sobre pecios y accidentes de buceo** del mismo autor:
-> [RMS Titanic](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · **SS Thistlegorm** (este estudio) · [Blue Hole de Dahab](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Cueva de Plura](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Cueva de Vaavu](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> 📚 **Serie de estudios sobre pecios y arqueología submarina** del mismo autor:
+> [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · **SS Thistlegorm (1941)** (este estudio) · [Faro de Alejandría (Pharos)](https://github.com/Oskillar28/descubrimientos/tree/main/faro-alejandria-pharos)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Pecio_SS_Thistlegorm%2C_mar_Rojo%2C_Egipto%2C_2022-03-29%2C_DD_01.jpg/1280px-Pecio_SS_Thistlegorm%2C_mar_Rojo%2C_Egipto%2C_2022-03-29%2C_DD_01.jpg" width="760" alt="El pecio del SS Thistlegorm en 2022">
@@ -45,6 +49,7 @@
 20. [Conclusiones](#20-conclusiones)
 21. [Metodología, límites y comprobación de originalidad](#21-metodología-límites-y-comprobación-de-originalidad)
 22. [Fuentes](#22-fuentes)
+23. [Créditos de las imágenes](#23-créditos-de-las-imágenes)
 
 ---
 
@@ -96,6 +101,9 @@
 ### 2.2 Sus viajes anteriores
 
 Antes del último viaje hizo **tres** travesías: a **Estados Unidos** (raíles de acero y piezas de avión), a **Argentina** (grano) y a las **Antillas** (ron). Divernet cita otro orden (África e India). En lo que todas coinciden es en que **no** se hundió en su primer viaje, como a veces se dice en las charlas de buceo. Antes de salir por última vez pasó unos dos meses en reparación en el río Clyde (Glasgow).
+
+![Perfil esquemático del Thistlegorm](figs/perfil_pecio.png)
+*Perfil esquemático del pecio con las bodegas, la zona de la explosión y las profundidades. Proporciones aproximadas. Ilustración propia.*
 
 ---
 
@@ -273,6 +281,9 @@ En el pecio siguen proyectiles, cajas de munición, cordita y los dos cañones d
 
 > 🧠 **Conclusión:** lo más razonable es hablar de **entre uno y varios millones de inmersiones** desde 1992. *Confianza en el orden de magnitud: 0,6; en una cifra exacta: 0,1.*
 
+![Estimación de buceadores desde 1992](figs/estimacion_buceadores.png)
+*Los tres escenarios de la tabla anterior en gráfico. Estimación propia, no un recuento. Ilustración propia.*
+
 ---
 
 ## 9. Las expediciones científicas: lo que se consiguió y lo que no
@@ -440,6 +451,9 @@ El dato más importante viene del artículo de **Simon Brown y Jon Henderson** (
 | **Ametralladora de estribor** | Su montaje giró **~90°** |
 | **Bodega 1** | **Casi sin cambios**: la parte más estable del barco |
 | **Popa** | Desplazada ~7 m desde el hundimiento; parte de la bodega 5 doblada sobre la superestructura |
+
+![Campo de restos y eje de la hélice, 2017–2022](figs/deterioro.png)
+*Dos de las medidas de la tabla anterior: el campo de restos se ha duplicado y el eje de la hélice ha perdido ~59 % de su sección. Datos de Brown y Henderson (2025); ilustración propia.*
 
 ### 13.1 Las causas
 
@@ -778,6 +792,18 @@ Hay más de 70 archivos buscando «Thistlegorm» en [Wikimedia Commons](https://
 
 - Cousteau, J.-Y. (1963). *The Living Sea*. Harper & Row.
 - Henderson, J., Mustard, A., Brown, S. y Postons, M. (2021). *Diving the Thistlegorm*. Dived Up.
+
+---
+
+## 23. Créditos de las imágenes
+
+Las fotografías vienen de **Wikimedia Commons** (y algunas copias en `fotos/`): su autor y su licencia figuran en el pie de cada foto y en la sección de fotos y vídeos. Las portadas de los vídeos y los gráficos siguientes son de elaboración propia.
+
+| Imagen | Autor | Licencia | Origen |
+|---|---|---|---|
+| Perfil esquemático del pecio (§2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/perfil_pecio.png](figs/perfil_pecio.png) · [script](scripts/figuras.py) |
+| Estimación de buceadores (§8.1) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/estimacion_buceadores.png](figs/estimacion_buceadores.png) · [script](scripts/figuras.py) |
+| Medidas del deterioro (§13) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/deterioro.png](figs/deterioro.png) · [script](scripts/figuras.py) |
 
 ---
 

@@ -7,14 +7,14 @@
 > **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Octubre 2026 (revisado en noviembre de 2026)
 > No soy experto en buceo técnico ni en cuevas. Este trabajo reúne fuentes públicas contrastadas y cálculos propios con fórmulas estándar, y señala en cada punto qué está confirmado y qué no.
 
-> 📄 **Versión PDF:** [Estudio_Cueva_Vaavu_Maldivas.pdf](Estudio_Cueva_Vaavu_Maldivas.pdf)
+> 📄 **Estudio completo en PDF (24 páginas):** [Estudio_Cueva_Vaavu_Maldivas.pdf](Estudio_Cueva_Vaavu_Maldivas.pdf) · [versión en inglés](Study_Vaavu_Cave_Maldives.pdf)
 
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de seis personas: cinco buceadores italianos y un buzo militar maldivo que murió intentando recuperarlos. Sus familias pueden leerlo. No incluye fotografías de las víctimas ni imágenes de sus cuerpos, y no pretende señalar culpables. El objetivo es entender **qué pudo ocurrir** y **cómo se pueden evitar** accidentes así.
 
 > 🔎 **La investigación oficial sigue abierta.** Ni Maldivas ni la fiscalía de Roma han publicado conclusiones. Todo lo que no está confirmado por una fuente oficial aparece aquí como **hipótesis**, con su origen y un nivel de confianza (0–1). Si detectas un error o un dato que haya cambiado, abre un *issue* en este repositorio y lo corregiré.
 
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:
-> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · **Cueva de Vaavu (Maldivas, 2026)** (este estudio)
+> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · **Cueva de Vaavu (Maldivas, 2026)** (este estudio)
 
 ![Felidhoo, capital del atolón de Vaavu](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Felidhoo%2C_Maldives_%28Unsplash%29.jpg/1280px-Felidhoo%2C_Maldives_%28Unsplash%29.jpg)
 *Felidhoo, la capital del atolón de Vaavu, con el arrecife y la laguna turquesa a su alrededor. La cueva del accidente está unos 14 km al norte. Foto: Ahmed Saffu, CC0, vía Wikimedia Commons.*

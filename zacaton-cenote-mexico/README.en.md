@@ -7,12 +7,15 @@
 > **Popular-science study** · Author: Óscar Ramírez Martín, an amateur diver researching the case · November 2026
 > I am not an expert in technical or cave diving. This work brings together cross-checked public sources and my own calculations with standard formulas, and says at each point what is confirmed and what is not.
 
-> 📄 **PDF version:** [Zacaton_Sheck_Exley_Study.pdf](Zacaton_Sheck_Exley_Study.pdf)
+> 📄 **Full study in PDF (16 pages):** [Zacaton_Sheck_Exley_Study.pdf](Zacaton_Sheck_Exley_Study.pdf) · [Spanish version](Estudio_Zacaton_Sheck_Exley.pdf)
 
 > ⚠️ **A note of respect.** This study deals with the real death of Sheck Exley in 1994. It contains no photographs of his body or of the recovery. The aim is to understand **what Zacatón is and why it is so dangerous**.
 
 > 📚 **Series of studies on diving accidents** by the same author:
-> [Blue Hole, Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · **Zacatón (Sheck Exley, 1994)** (this study) · [Plura cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · **Zacatón (Sheck Exley, 1994)** (this study) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Plura Cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu Cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+
+![Schematic section of Zacatón](figs_en/corte_zacaton.png)
+*Schematic section of Zacatón with the depth measured by DEPTHX and the deepest dives. Author's own illustration (approximate vertical scale).*
 
 ---
 
@@ -36,6 +39,7 @@
 16. [Conclusions](#16-conclusions)
 17. [Method, limits and confidence](#17-method-limits-and-confidence)
 18. [Sources](#18-sources)
+19. [Image credits](#19-image-credits)
 
 ---
 
@@ -189,6 +193,9 @@ Evidence in support:
 | 13 | 2000 | Bowden, Kristovich, Hunt, Gary | Science and training dives | Various | ✅ |
 | 14 | 2007 | **DEPTHX robot** (no people) | **318–319 m**, the bottom | — | ✅ About 50 robot dives in total, according to LiveScience |
 
+![Documented dives in Zacatón](figs_en/inmersiones.png)
+*Depth of every documented dive. Only the DEPTHX robot has reached the floor. Author's own illustration.*
+
 ### 6.1 Tally
 
 | | Number |
@@ -269,6 +276,9 @@ Pressure in fresh water at sea level: *P ≈ 1.013 + 0.0979 × depth (m)*. Water
 | **Air** · density | 31.2 g/L | 32.8 g/L | — |
 
 *My own calculation using the ideal gas law. My ppO₂ for the travel mix (2.86 bar) matches the medical report's (~2.9 atm), which validates the method. For narcosis, my equivalent-depth figure is somewhat higher than the report's (~92 m against 74 m) because different conventions are used.*
+
+![Oxygen and density of the mixes at 268 m](figs_en/mezclas_268m.png)
+*The table above as a chart: both of Exley's mixes exceed today's oxygen or density limits. Own calculation and illustration.*
 
 ### 8.3 What it means
 
@@ -548,6 +558,18 @@ Others:
 
 ---
 
-> **Licence:** original text and diagrams under **CC BY-SA 4.0**.
+## 19. Image credits
+
+Photos of the site are not embedded in this study: they are linked to their original pages in the photos and videos section, with their authors and licences. The figures below are my own.
+
+| Image | Author | Licence | Source |
+|---|---|---|---|
+| Schematic section of the cenote (cover) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/corte_zacaton.png](figs_en/corte_zacaton.png) · [script](scripts/figuras.py) |
+| Dives chart (§6) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/inmersiones.png](figs_en/inmersiones.png) · [script](scripts/figuras.py) |
+| Gas mixes at 268 m (§8.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/mezclas_268m.png](figs_en/mezclas_268m.png) · [script](scripts/figuras.py) |
+
+---
+
+> **Licence:** original text, diagrams and figures under **CC BY-SA 4.0**.
 
 *In memory of Sheck Exley (1949–1994).*

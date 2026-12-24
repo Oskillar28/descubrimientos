@@ -8,9 +8,11 @@
 > Based on cross-checked public sources and my own calculations.
 
 > 📚 **Series of studies on diving accidents** by the same author:
-> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · **Plura cave (Norway, 2014)** (this study) · [Vaavu cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · **Plura Cave (Norway, 2014)** (this study) · [Vaavu Cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
 
 > ⚠️ **A note of respect.** This study deals with the real deaths of two Finnish divers. It includes no images of the victims and no links to their helmet-camera footage of the accident. The aim is to understand **what happened**, **why**, and **what was learned**.
+
+> 📄 **Full study in PDF (17 pages):** [Plura_Cave_Norway_Study.pdf](Plura_Cave_Norway_Study.pdf) · [Spanish version](Estudio_Cueva_Plura_Noruega.pdf)
 
 ![The Plura river in the Plurdalen valley](https://commons.wikimedia.org/wiki/Special:FilePath/Plura_G.JPG?width=1280)
 *The Plura river running through the Plurdalen valley (Rana, Nordland, Norway), July 2007. Beneath this valley lies the deepest flooded cave in Northern Europe. Photo: Sandivas, CC BY-SA 3.0, via Wikimedia Commons.*
@@ -105,7 +107,7 @@ The two cases are opposites, and that is why each one explains the other:
 
 ### 4.2 The structure
 
-![Schematic profile of the traverse](figs/perfil_en.png)
+![Schematic profile of the traverse](figs_en/perfil.png)
 *Schematic profile of the 2014 traverse. Not to scale: an approximate reconstruction from the sources. My own drawing.*
 
 | Section | What is there | Depth |
@@ -149,7 +151,7 @@ timeline
     7 Feb, 2 am : The alarm is raised. The three survivors are flown to a recompression chamber
 ```
 
-![Hours in the water](figs/duraciones_en.png)
+![Hours in the water](figs_en/duraciones.png)
 *Planned vs actual. Data from Helsingin Sanomat. My own chart.*
 
 ### 5.1 Team 1: Grönqvist and Huotarinen
@@ -198,7 +200,7 @@ $$P_{\text{absolute}} = 1 + \frac{\text{depth (m)}}{10}$$
 | Narcosis (equivalent depth) | Like very heavy drunkenness | Like being at ~25 m |
 | Gas density | **17.9 g/L** | **7.2 g/L** |
 
-![Breathing gas vs depth](figs/gases_en.png)
+![Breathing gas vs depth](figs_en/gases.png)
 *Oxygen partial pressure and gas density for air and for an example trimix. The grey band is Plura's deep zone. My own calculation.*
 
 That is why divers use **trimix** (oxygen + helium + nitrogen) in a **rebreather**, which holds oxygen at a set value and recycles exhaled gas. But look at the right-hand chart: **even with trimix, gas density at 130 m exceeds the recommended limit** (5.2 g/L) and approaches or passes the maximum (6.2 g/L).
@@ -574,7 +576,7 @@ A curious detail: no fish are believed to live in the cave, yet one scene in the
 | Diver running a guideline | Ryan Cantey | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cave_diver_running_a_reel.jpg) |
 | Inspiration rebreather | EMDX | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Plongee-RecycleurInspiration_20040221-153656.jpg) |
 | Trailer thumbnail | Monami Agency / Juan Reina | © their authors (link to the official video) | [YouTube](https://www.youtube.com/watch?v=mEDOeS782rc) |
-| Profile, charts and diagrams (`figs/`) | Óscar Ramírez Martín | CC BY-SA 4.0 | My own work |
+| Profile, charts and diagrams (`figs/`, `figs_en/`) | Óscar Ramírez Martín | CC BY-SA 4.0 | My own work |
 
 > **Licence of this document:** text and own charts under **CC BY-SA 4.0**. Each photograph keeps its author's licence.
 

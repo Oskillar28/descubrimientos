@@ -7,13 +7,15 @@
 > **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Noviembre 2026
 > No soy experto en buceo técnico ni en pecios profundos. Este trabajo reúne fuentes públicas contrastadas y cálculos propios con fórmulas estándar, y señala en cada punto qué está confirmado y qué no.
 
-> 📄 **Versión PDF:** [Estudio_Britannic_Carl_Spencer.pdf](Estudio_Britannic_Carl_Spencer.pdf)
+> 📄 **Estudio completo en PDF (20 páginas):** [Estudio_Britannic_Carl_Spencer.pdf](Estudio_Britannic_Carl_Spencer.pdf) · [versión en inglés](Britannic_Carl_Spencer_Study.pdf)
 
 > ⚠️ **Nota de respeto.** Este estudio trata la muerte real de Carl Spencer (2009) y, más brevemente, las de Tim Saville y Vincent Hong (2019). Sus familias pueden leerlo. No incluye imágenes de sus cuerpos ni pretende señalar culpables. Todo lo que no está confirmado por una fuente oficial aparece como **hipótesis**, con un nivel de confianza (0–1).
 
 > 📚 **Serie de estudios sobre accidentes de buceo** del mismo autor:
-> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · **Britannic (Carl Spencer, 2009)** (este estudio) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
-> Continuación de [RMS Titanic: del astillero al abismo](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia).
+> [Blue Hole de Dahab (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat (Deon Dreyer y Dave Shaw, 1994–2005)](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · **Britannic (Carl Spencer, 2009)** (este estudio) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Cueva de Plura (Noruega, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Cueva de Vaavu (Maldivas, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+
+> 📚 **Serie de estudios sobre pecios y arqueología submarina** del mismo autor:
+> [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · **HMHS Britannic (1916)** (este estudio) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · [Faro de Alejandría (Pharos)](https://github.com/Oskillar28/descubrimientos/tree/main/faro-alejandria-pharos)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/1280px-HMHS_Britannic.jpg" width="760" alt="El HMHS Britannic como buque hospital">
@@ -42,6 +44,7 @@
 16. [Conclusiones](#16-conclusiones)
 17. [Metodología, límites y nivel de confianza](#17-metodología-límites-y-nivel-de-confianza)
 18. [Fuentes](#18-fuentes)
+19. [Créditos de las imágenes](#19-créditos-de-las-imágenes)
 
 ---
 
@@ -165,6 +168,9 @@ timeline
 | Récord | Es el **mayor transatlántico hundido** del mundo | Wikipedia |
 | Agua | Muy clara, pero con **corrientes fuertes** (2–3 nudos) | Sidetracked, DAN |
 
+![El pecio y las profundidades clave](figs/pecio_profundidades.png)
+*Esquema del pecio a ~120 m y de las dos profundidades clave de la última inmersión de Carl Spencer. No a escala horizontal. Ilustración propia.*
+
 ### 4.1 Quién manda en el pecio
 
 - **Propietario:** Simon Mills compró el título legal al gobierno británico en **agosto de 1996**, por unas **15.000 £** según Mares. Su idea, en sus palabras: dejarlo como está.
@@ -194,6 +200,9 @@ timeline
 | **6–13 mayo 2025** | **Simon Mills** con el Ministerio de Cultura (seguridad: Tzavelakos, Kovacs, Kohler) | Primera **recuperación de objetos**: la campana del vigía, el farol de babor, prismáticos, azulejos de los baños turcos, un lavabo de porcelana | Protothema, Euronews, Western Front Association |
 
 > 🧠 **Razonamiento:** en 1999 la GUE escribió que solo tres grupos habían tenido permiso para acceder al pecio desde 1975. El Britannic no es un pecio «de turismo»: cada expedición necesita permisos, un barco fondeado y semanas de logística. Por eso se pueden contar casi una a una, a diferencia de las inmersiones en un cenote como el Zacatón. *Confianza 0,7.*
+
+![Cronología de las expediciones](figs/cronologia_expediciones.png)
+*Los hitos de la tabla anterior en una línea de tiempo (sin escala). Ilustración propia.*
 
 ---
 
@@ -321,6 +330,9 @@ Presión en agua de mar: *P ≈ 1,013 + 0,1006 × profundidad (m)*.
 - A 37 m, Spencer respiraba **~2,35 bar** de oxígeno: casi **1,5 veces** el máximo aceptado. Con esa presión, el riesgo de **convulsión en pocos minutos** es muy alto, y más con el esfuerzo, el estrés y el CO₂ acumulado de una emergencia larga.
 
 *Cálculo propio con Python. Comprobación del método: con la misma fórmula, el aire de la campana de 2016 a 90 m da 2,11 bar, y Leigh Bishop escribe que allí la ppO₂ «superaba 2,0». Coincide.*
+
+![Oxígeno del aire y del nitrox 50 según la profundidad](figs/ppo2_nitrox50.png)
+*La tabla anterior en gráfico: a ~37 m, la botella marcada «aire» daba ~2,35 bar de oxígeno, muy por encima de los límites. Cálculo e ilustración propios.*
 
 ### 9.3 Las dos versiones encajan
 
@@ -663,6 +675,18 @@ Otros (no comprobados uno a uno):
 - Mills, S. (2019). *Exploring the Britannic*. Adlard Coles.
 - Kohler, R. (2016). *Mystery of the Last Olympian: Titanic's Tragic Sister Britannic*.
 - Matsen, B. (2008). *Titanic's Last Secrets*.
+
+---
+
+## 19. Créditos de las imágenes
+
+Las fotografías vienen de **Wikimedia Commons**: su autor y su licencia figuran en el pie de cada foto y en la sección de fotos, mapas y vídeos. Los gráficos siguientes son de elaboración propia.
+
+| Imagen | Autor | Licencia | Origen |
+|---|---|---|---|
+| Esquema del pecio y profundidades (§4) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/pecio_profundidades.png](figs/pecio_profundidades.png) · [script](scripts/figuras.py) |
+| Cronología de expediciones (§5) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/cronologia_expediciones.png](figs/cronologia_expediciones.png) · [script](scripts/figuras.py) |
+| ppO₂ del aire y del nitrox 50 (§9.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/ppo2_nitrox50.png](figs/ppo2_nitrox50.png) · [script](scripts/figuras.py) |
 
 ---
 

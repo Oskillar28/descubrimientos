@@ -1,25 +1,25 @@
-<p align="right"><a href="README.md">🇪🇸 Versión en español</a></p>
-
 # 🚢 RMS Titanic: from the shipyard to the abyss
 
 ### An educational study: the ship, the sinking, the expeditions, the current state of the wreck, life at 3,800 metres, and the debate over what to do with what remains
+
+> 🇪🇸 **[Versión en castellano](README.md)**
+
+> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · November 2026
+> **Method:** cross-checking primary sources (official reports, scientific papers, Wikipedia and its references, reputable press) + my own reasoning. Each block carries a **confidence level** (0.0–1.0), and at the end there are sections on **limitations** and **originality checks**.
+
+> 📄 **Full study in PDF (20 pages):** [RMS_Titanic_Study.pdf](RMS_Titanic_Study.pdf) · [Spanish version](Estudio_RMS_Titanic.pdf)
+
+> 🎬 **Video summary (7 min):** click the image to watch it in your browser · [download MP4](video/Titanic_study_video_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/titanic-pecio-historia/video/)
+>
+> [![Watch the video summary of the study](video/thumbnail_en.jpg)](https://oskillar28.github.io/descubrimientos/titanic-pecio-historia/video/#en)
+
+> 📚 **Series of studies on shipwrecks and underwater archaeology** by the same author:
+> **RMS Titanic (1912)** (this study) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · [Lighthouse of Alexandria (Pharos)](https://github.com/Oskillar28/descubrimientos/tree/main/faro-alejandria-pharos)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/1280px-RMS_Titanic_3_%28cropped_to_ship%29.jpg" width="760" alt="Titanic leaving Southampton, April 1912">
   <br><sub><i>RMS Titanic leaving Southampton on 10 April 1912. Public-domain photograph (Wikimedia Commons).</i></sub>
 </p>
-
-> **Author:** Óscar Ramírez Martín · **Research date:** 1 November 2026
-> **Method:** cross-checking primary sources (official reports, scientific papers, Wikipedia and its references, reputable press) + my own reasoning. Each block carries a **confidence level** (0.0–1.0), and at the end there are sections on **limitations** and **originality checks**.
-
-## 🎬 The study on video
-
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/Oskillar28/descubrimientos@main/titanic-pecio-historia/video/Titanic_study_video_EN.mp4"><img src="video/thumbnail_en.jpg" width="760" alt="Watch the video summary of the study"></a>
-  <br><sub><i>A 7-minute animated summary of the whole study, narrated in English. Click the image to watch it in your browser. Also available <a href="https://cdn.jsdelivr.net/gh/Oskillar28/descubrimientos@main/titanic-pecio-historia/video/Titanic_estudio_video.mp4">in Spanish</a>.</i></sub>
-</p>
-
----
 
 ## 📑 Contents
 
@@ -40,7 +40,7 @@
 15. [Legal framework: who protects the Titanic](#15-legal-framework-who-protects-the-titanic)
 16. [Technical glossary](#16-technical-glossary)
 17. [Fact-checking and originality](#17-fact-checking-and-originality)
-18. [Limitations of this study](#18-limitations-of-this-study)
+18. [Method, limits and confidence](#18-method-limits-and-confidence)
 19. [Sources](#19-sources)
 20. [Image credits](#20-image-credits)
 
@@ -74,6 +74,9 @@
 </p>
 
 **Confidence: 0.95.** Dimensions and dates are stable and match across every source consulted.
+
+![Lifeboat seats vs people on board](figs_en/botes_salvavidas.png)
+*From the data sheet: the 20 lifeboats had 1,178 seats for ~2,208 people on board. Author's own illustration.*
 
 ---
 
@@ -235,6 +238,9 @@ For 73 years nobody knew exactly where it was. Several sonar expeditions failed 
 | 2025 | RMST | No expedition; lawsuit over recoveries withdrawn | — |
 | **2026** | Norfolk court (USA) | Auction of ~100 objects blocked (see section 14) | ⚖️ |
 
+![Timeline of descents to the Titanic](figs_en/cronologia_bajadas.png)
+*The descents in the table above, coloured by outcome (not to time scale). Author's own illustration.*
+
 ### 7.1 The most important successes
 1. **Finding it** (1985), solving where it lay.
 2. **Proving it broke apart at the surface** (some witnesses said so in 1912 and were not fully believed).
@@ -352,6 +358,9 @@ In summer 2022 (unveiled in 2023) the deep-sea mapping company **Magellan** and 
 | Descent time | ~2 hours | The same to come back up |
 
 🧠 **Calculation:** 3,800 m ÷ 10 m/bar ≈ 380 bar, + 1 bar of atmosphere ≈ 381 bar. 1 bar ≈ 1 kg per cm², so each square centimetre bears about **390 kg**. **Confidence: 0.95.**
+
+![How deep the Titanic lies](figs_en/profundidad_titanic.png)
+*The Titanic at ~3,800 m compared with the ocean's light zones and with other wrecks in this series. Author's own illustration.*
 
 ---
 
@@ -551,7 +560,16 @@ In August 2026, RMST sought permission to **auction ~100 objects** (jewellery, c
 
 ---
 
-## 18. Limitations of this study
+## 18. Method, limits and confidence
+
+**How this was done:**
+
+1. The topic was broken into parts (one per section) and each part was researched separately.
+2. Each fact was checked against at least two independent sources where possible; conflicting figures are flagged in the text.
+3. Every block carries a confidence level (0.0–1.0). Fact-checking and the originality check are in [§17](#17-fact-checking-and-originality).
+4. All text is my own wording; no paragraphs are copied from any source. Charts are my own, made with a Python script ([`scripts/figuras.py`](scripts/figuras.py)).
+
+**Limits:**
 
 1. **No access to the raw data** of the 3D scan (privately owned); the published conclusions are used.
 2. **The wreck's condition is changing**: the last extensive documentation dates from 2024. No major known expeditions took place in 2025 or 2026.
@@ -559,6 +577,23 @@ In August 2026, RMST sought permission to **auction ~100 objects** (jewellery, c
 4. **Predictions of disappearance**: highly uncertain; no scientific model is conclusive.
 5. **Causes of the sinking**: the rivet theory is based on the analysis of a handful of rivets (out of about 3 million).
 6. **Ethical debate**: the conclusions in section 14.5 are a reasoned opinion, not a fact.
+
+**Confidence by block** (the first value given in each section):
+
+| Block | Confidence |
+|---|---|
+| §1. Ship specifications | 0.95 |
+| §2. History: construction and maiden voyage | 0.85 |
+| §3. The night of the sinking, minute by minute | 0.85 |
+| §5. Consequences: what changed at sea | 0.95 |
+| §6. Discovery of the wreck (1985) | 0.95 |
+| §8. The Titan submersible tragedy (2023) | 0.9 |
+| §9. The full 3D scan: what the “digital twin” revealed | 0.8 |
+| §10. Current state of the Titanic (2026) | 0.6 |
+| §11. The environment: what it is like at 3,800 metres | 0.95 |
+| §12. Animals, microbes and “vegetation” on the wreck | 0.99 |
+| §14. Touch the wreck? Raise objects? The great debate | 0.99 |
+| §15. Legal framework: who protects the Titanic | 0.85 |
 
 ---
 
@@ -629,6 +664,9 @@ All images load from **Wikimedia Commons**. Click each link to see the exact aut
 | Watch | [File:Titanic_watch.jpg](https://commons.wikimedia.org/wiki/File:Titanic_watch.jpg) |
 | Coal | [File:Coal_from_the_Titanic.jpg](https://commons.wikimedia.org/wiki/File:Coal_from_the_Titanic.jpg) |
 | Bell | [File:Titanic_bell.JPG](https://commons.wikimedia.org/wiki/File:Titanic_bell.JPG) |
+| Lifeboats vs people (§1) · Óscar Ramírez Martín, CC BY-SA 4.0 | [figs_en/botes_salvavidas.png](figs_en/botes_salvavidas.png) · [script](scripts/figuras.py) |
+| Descents timeline (§7) · Óscar Ramírez Martín, CC BY-SA 4.0 | [figs_en/cronologia_bajadas.png](figs_en/cronologia_bajadas.png) · [script](scripts/figuras.py) |
+| Depth of the Titanic (§11) · Óscar Ramírez Martín, CC BY-SA 4.0 | [figs_en/profundidad_titanic.png](figs_en/profundidad_titanic.png) · [script](scripts/figuras.py) |
 
 ---
 

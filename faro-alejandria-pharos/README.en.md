@@ -1,16 +1,21 @@
-<p align="right"><a href="README.md">🇪🇸 Versión en castellano</a></p>
-
 # 🗼 The Lighthouse of Alexandria: from world wonder to underwater puzzle
 
 ### A popular-science study: the history of the Pharos, how it fell, every time people have dived to look for it (what worked and what didn't), the state of the site today, what lives among its stones, and the debate over what to raise and what to leave
+
+> 🇪🇸 **[Versión en castellano](README.md)**
+
+> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · November 2026
+> **Method:** cross-checking sources (CNRS press releases, scientific papers, archaeology magazines, the official website of Egypt's Ministry of Tourism and Antiquities, Wikipedia and its references, the press) + my own reasoning. Every block has a **confidence level** (0.0–1.0). At the end there is a **glossary**, a **fact-checking and originality** section and a **limitations** section.
+
+> 📄 **Full study in PDF (24 pages):** [Lighthouse_of_Alexandria_Study.pdf](Lighthouse_of_Alexandria_Study.pdf) · [Spanish version](Estudio_Faro_de_Alejandria.pdf)
+
+> 📚 **Series of studies on shipwrecks and underwater archaeology** by the same author:
+> [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · **Lighthouse of Alexandria (Pharos)** (this study)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Philip_Galle_-_Lighthouse_of_Alexandria_%28Pharos_of_Alexandria%29_-_1572.jpg/960px-Philip_Galle_-_Lighthouse_of_Alexandria_%28Pharos_of_Alexandria%29_-_1572.jpg" width="760" alt="Engraving of the Lighthouse of Alexandria by Philip Galle, 1572">
   <br><sub><i>The Pharos as imagined by Philip Galle in 1572, the earliest known modern depiction. It is an artistic interpretation, not an accurate portrait. Public domain (Wikimedia Commons).</i></sub>
 </p>
-
-> **Author:** Óscar Ramírez Martín, amateur diver doing his own research · **Research date:** 26 November 2026
-> **Method:** cross-checking sources (CNRS press releases, scientific papers, archaeology magazines, the official website of Egypt's Ministry of Tourism and Antiquities, Wikipedia and its references, the press) + my own reasoning. Every block has a **confidence level** (0.0–1.0). At the end there is a **glossary**, a **fact-checking and originality** section and a **limitations** section.
 
 ---
 
@@ -33,7 +38,7 @@
 15. [Legal framework: who protects the Pharos](#15-legal-framework-who-protects-the-pharos)
 16. [Technical glossary](#16-technical-glossary)
 17. [Fact-checking and originality](#17-fact-checking-and-originality)
-18. [Limitations of the study](#18-limitations-of-the-study)
+18. [Method, limits and confidence](#18-method-limits-and-confidence)
 19. [Photos and videos](#19-photos-and-videos)
 20. [Sources](#20-sources)
 21. [Image credits](#21-image-credits)
@@ -132,6 +137,9 @@ A legend says the people of Pharos were **wreckers** and that the lighthouse was
 
 🧠 **Reasoning:** no ancient measurement is exact (they used cubits and spans of varying length), and the lighthouse was **repaired and shortened** several times after earthquakes, so each traveller saw a different tower. The safest figure is **“a little over 100 m”**, taller than almost any building in the world until modern times apart from the great pyramids. **Confidence in “over 100 m”: 0.8; in an exact figure: 0.4.**
 
+![Heights proposed for the Lighthouse](figs_en/alturas.png)
+*The heights in the table above next to three well-known structures, for reference. Author's own illustration.*
+
 ### 4.2 Inside
 - **Three tapering sections:** a square base with a central core, an octagonal section and a cylindrical section.
 - According to the Andalusian traveller **Abu al-Haggag al-Balawi**, who measured it in **1166**, inside there was a **ramp** wide enough for **two riders** to pass each other, and dozens of rooms.
@@ -141,6 +149,9 @@ A legend says the people of Pharos were **wreckers** and that the lighthouse was
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Leuchtturm_von_Alexandria.png/960px-Leuchtturm_von_Alexandria.png" width="650" alt="3D reconstruction of the Lighthouse of Alexandria">
   <br><sub><i>3D reconstruction of the lighthouse (not the PHAROS one). SciVi 3D studio, CC BY-SA 4.0 (Wikimedia Commons).</i></sub>
 </p>
+
+![Sketch of the Lighthouse's three sections](figs_en/esquema_torre.png)
+*The three sections described by the sources, with the height of the PHAROS model (2026). The proportions of each section are illustrative. Author's own illustration.*
 
 ### 4.3 The light
 - At night a **fire** was lit at the top. Medieval sources also mention a **mirror** that reflected the sun by day.
@@ -228,6 +239,9 @@ The 10th-century Arab historian **al-Masudi** tells how the Byzantine Empire sen
 
 ### 6.3 The Citadel of Qaitbay
 In **1477** the Mamluk sultan **al-Ashraf Qaitbay** built a fortress on the spot to defend Alexandria against the Ottomans. He used **the lighthouse platform and its stones**. Whatever he did not use, and had already fallen into the sea, stayed there. **Thanks to that, we know today where to look.** **Confidence: 0.9.**
+
+![Timeline of the Lighthouse](figs_en/cronologia.png)
+*From the completed Lighthouse around 280 BC to the raising of blocks in 2025 (not to time scale). Author's own illustration.*
 
 ---
 
@@ -609,7 +623,16 @@ I cite Law 117/1983 from general knowledge, without having read the full text. *
 
 ---
 
-## 18. Limitations of the study
+## 18. Method, limits and confidence
+
+**How this was done:**
+
+1. The topic was broken into parts (one per section) and each part was researched separately.
+2. Each fact was checked against at least two independent sources where possible; conflicting figures are flagged in the text.
+3. Every block carries a confidence level (0.0–1.0). Fact-checking and the originality check are in [§17](#17-fact-checking-and-originality).
+4. All text is my own wording; no paragraphs are copied from any source. Charts are my own, made with a Python script ([`scripts/figuras.py`](scripts/figuras.py)).
+
+**Limits:**
 
 1. **I have not dived the site:** everything comes from published sources.
 2. **The full PHAROS data is not public:** there are only press releases, articles and documentaries. The final scientific publications are still missing.
@@ -620,8 +643,27 @@ I cite Law 117/1983 from general knowledge, without having read the full text. *
 7. **The ethical debate** in section 14 is a reasoned opinion, not a fact.
 8. **The legal situation and the projects** (underwater museum) may have changed after November 2026.
 
----
+**Confidence by block** (the first value given in each section):
 
+| Block | Confidence |
+|---|---|
+| §1. Fact sheet | 0.85 |
+| §2. Why a lighthouse was needed: Alexandria and the island of Pharos | 0.85 |
+| §3. Construction: who, when and how much | 0.8 |
+| §4. What it looked like: height, floors, light and statues | 0.8 |
+| §5. 1,600 years of life: the Pharos in history | 0.6 |
+| §6. The fall: earthquakes, legends and the Citadel of Qaitbay | 0.8 |
+| §7. Every dive: explorations, successes and failures | 0.8 |
+| §8. The PHAROS project and the “digital twin” (2022–2026) | 0.85 |
+| §9. Current state of the site (2026) | 0.5 |
+| §10. The environment: diving at 2–9 metres in Alexandria | 0.8 |
+| §11. Animals and “vegetation” among the stones | 0.9 |
+| §12. What lies on the seabed: the objects on the site | 0.7 |
+| §13. What has already been raised | 0.75 |
+| §14. Touch the site? Raise objects? The big debate | 0.8 |
+| §15. Legal framework: who protects the Pharos | 0.9 |
+
+---
 
 ## 19. Photos and videos
 
@@ -728,6 +770,9 @@ All photos load from **Wikimedia Commons**; video thumbnails load from YouTube. 
 | *Brachidontes pharaonis* | Manuel Caballer (MNHN) | CC BY 4.0 | [File](https://commons.wikimedia.org/wiki/File:Brachidontes_pharaonis_(MNHN-IM-2000-33997)_001.jpeg) |
 | *Siganus rivulatus* | Roberto Pillon | CC BY 3.0 | [File](https://commons.wikimedia.org/wiki/File:Siganus_rivulatus.jpg) |
 | *Pterois miles* | Vasilis Andreou | CC BY-SA 4.0 | [File](https://commons.wikimedia.org/wiki/File:Pterois_miles_2.jpg) |
+| Proposed heights (§4.1) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/alturas.png](figs_en/alturas.png) · [script](scripts/figuras.py) |
+| Three-section sketch (§4.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/esquema_torre.png](figs_en/esquema_torre.png) · [script](scripts/figuras.py) |
+| Timeline (§5–7) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/cronologia.png](figs_en/cronologia.png) · [script](scripts/figuras.py) |
 
 ---
 

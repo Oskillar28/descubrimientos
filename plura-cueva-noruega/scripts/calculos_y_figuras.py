@@ -3,7 +3,7 @@
 Calculations and figures for the Plura cave study (Norway, 2014).
 
 Uso / usage:  python3 scripts/calculos_y_figuras.py
-Genera / writes: figs/*_es.png, figs/*_en.png y calculos.txt
+Genera / writes: figs/*.png (castellano), figs_en/*.png (English) y calculos.txt
 
 ATENCIÓN: cálculos divulgativos. No sirven para planificar inmersiones reales.
 WARNING: educational only. Do not use to plan real dives.
@@ -16,6 +16,8 @@ import matplotlib.pyplot as plt
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIGS = os.path.join(BASE, "figs")
+os.makedirs(os.path.join(BASE, "figs_en"), exist_ok=True)
+FIGDIR = lambda lang: os.path.join(BASE, "figs" if lang == "es" else "figs_en")
 os.makedirs(FIGS, exist_ok=True)
 
 # ---------------------------------------------------------------- física
@@ -130,7 +132,7 @@ for lang, t in T.items():
                     arrowprops=dict(arrowstyle="-", color=c, lw=1))
     fig.text(.01, .01, t["note"], fontsize=7.5, color="#555")
     fig.tight_layout(rect=(0, .03, 1, 1))
-    fig.savefig(os.path.join(FIGS, f"perfil_{lang}.png"), dpi=150); plt.close(fig)
+    fig.savefig(os.path.join(FIGDIR(lang), "perfil.png"), dpi=150); plt.close(fig)
 
     # 2 ─ gases
     d = np.linspace(0, 140, 281)
@@ -150,7 +152,7 @@ for lang, t in T.items():
         a.text(108, a.get_ylim()[1] * .55, t["cave"], fontsize=7.5, color="#333", rotation=90, ha="right")
     fig.suptitle(t["gas_t"], fontweight="bold")
     fig.tight_layout()
-    fig.savefig(os.path.join(FIGS, f"gases_{lang}.png"), dpi=150); plt.close(fig)
+    fig.savefig(os.path.join(FIGDIR(lang), "gases.png"), dpi=150); plt.close(fig)
 
     # 3 ─ duraciones
     vals = [5, 8.5, 11.5]
@@ -162,6 +164,6 @@ for lang, t in T.items():
     ax.invert_yaxis(); ax.set_xlabel(t["hours"]); ax.set_xlim(0, 13.5)
     ax.set_title(t["dur_t"], fontweight="bold")
     fig.tight_layout()
-    fig.savefig(os.path.join(FIGS, f"duraciones_{lang}.png"), dpi=150); plt.close(fig)
+    fig.savefig(os.path.join(FIGDIR(lang), "duraciones.png"), dpi=150); plt.close(fig)
 
 print("Figuras en", FIGS)

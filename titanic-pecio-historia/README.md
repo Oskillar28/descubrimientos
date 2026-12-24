@@ -1,25 +1,25 @@
-<p align="right"><a href="README.en.md">🇬🇧 English version</a></p>
-
 # 🚢 RMS Titanic: del astillero al abismo
 
 ### Estudio divulgativo: el barco, el hundimiento, las expediciones, el estado actual del pecio, la vida a 3.800 metros y el debate sobre qué hacer con lo que queda
+
+> 🇬🇧 **[English version](README.en.md)**
+
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026
+> **Método:** contraste de fuentes primarias (informes oficiales, artículos científicos, Wikipedia con sus referencias, prensa de referencia) + razonamiento propio. Cada bloque lleva un **nivel de confianza** (0,0–1,0) y al final hay una sección de **limitaciones** y otra de **verificación de originalidad**.
+
+> 📄 **Estudio completo en PDF (20 páginas):** [Estudio_RMS_Titanic.pdf](Estudio_RMS_Titanic.pdf) · [versión en inglés](RMS_Titanic_Study.pdf)
+
+> 🎬 **Vídeo resumen (8 min):** pulsa la imagen para verlo en el navegador · [descargar MP4](video/Titanic_estudio_video.mp4) · [English version](https://oskillar28.github.io/descubrimientos/titanic-pecio-historia/video/#en)
+>
+> [![Ver el vídeo resumen del estudio](video/miniatura.jpg)](https://oskillar28.github.io/descubrimientos/titanic-pecio-historia/video/)
+
+> 📚 **Serie de estudios sobre pecios y arqueología submarina** del mismo autor:
+> **RMS Titanic (1912)** (este estudio) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · [Faro de Alejandría (Pharos)](https://github.com/Oskillar28/descubrimientos/tree/main/faro-alejandria-pharos)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/1280px-RMS_Titanic_3_%28cropped_to_ship%29.jpg" width="760" alt="El Titanic saliendo de Southampton, abril de 1912">
   <br><sub><i>El RMS Titanic zarpando de Southampton el 10 de abril de 1912. Fotografía de dominio público (Wikimedia Commons).</i></sub>
 </p>
-
-> **Autor:** Óscar Ramírez Martín · **Fecha de la investigación:** 1 de noviembre de 2026
-> **Método:** contraste de fuentes primarias (informes oficiales, artículos científicos, Wikipedia con sus referencias, prensa de referencia) + razonamiento propio. Cada bloque lleva un **nivel de confianza** (0,0–1,0) y al final hay una sección de **limitaciones** y otra de **verificación de originalidad**.
-
-## 🎬 El estudio en vídeo
-
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/Oskillar28/descubrimientos@main/titanic-pecio-historia/video/Titanic_estudio_video.mp4"><img src="video/miniatura.jpg" width="760" alt="Ver el vídeo resumen del estudio"></a>
-  <br><sub><i>Resumen animado de todo el estudio en 8 minutos, con voz en off en castellano. Pulsa la imagen para verlo en el navegador. También disponible <a href="https://cdn.jsdelivr.net/gh/Oskillar28/descubrimientos@main/titanic-pecio-historia/video/Titanic_study_video_EN.mp4">en inglés</a>.</i></sub>
-</p>
-
----
 
 ## 📑 Índice
 
@@ -40,7 +40,7 @@
 15. [Marco legal: quién protege el Titanic](#15-marco-legal-quién-protege-el-titanic)
 16. [Glosario técnico](#16-glosario-técnico)
 17. [Verificación de datos y de originalidad](#17-verificación-de-datos-y-de-originalidad)
-18. [Limitaciones del estudio](#18-limitaciones-del-estudio)
+18. [Metodología, límites y nivel de confianza](#18-metodología-límites-y-nivel-de-confianza)
 19. [Fuentes](#19-fuentes)
 20. [Créditos de las imágenes](#20-créditos-de-las-imágenes)
 
@@ -74,6 +74,9 @@
 </p>
 
 **Confianza: 0,95.** Las cifras de dimensiones y fechas son estables y coinciden en todas las fuentes consultadas.
+
+![Plazas en los botes frente a personas a bordo](figs/botes_salvavidas.png)
+*Con los datos de la ficha: los 20 botes tenían 1.178 plazas para ~2.208 personas a bordo. Ilustración propia.*
 
 ---
 
@@ -235,6 +238,9 @@ Durante 73 años nadie sabía exactamente dónde estaba. Varias expediciones con
 | 2025 | RMST | Sin expedición; retirada la demanda sobre recuperaciones | — |
 | **2026** | Tribunal de Norfolk (EE. UU.) | Bloqueada la subasta de ~100 objetos (ver sección 14) | ⚖️ |
 
+![Cronología de las bajadas al Titanic](figs/cronologia_bajadas.png)
+*Las bajadas de la tabla anterior, coloreadas según el resultado (sin escala de tiempo). Ilustración propia.*
+
 ### 7.1 Los éxitos más importantes
 1. **Encontrarlo** (1985), resolviendo dónde estaba.
 2. **Demostrar que se partió en superficie** (algunos testigos lo dijeron en 1912 y no se les creyó del todo).
@@ -352,6 +358,9 @@ En el verano de 2022 (presentado en 2023), la empresa de cartografía submarina 
 | Tiempo de bajada | ~2 horas | Lo mismo para subir |
 
 🧠 **Cálculo:** 3.800 m ÷ 10 m/bar ≈ 380 bar, + 1 bar de atmósfera ≈ 381 bar. 1 bar ≈ 1 kg por cm², así que cada centímetro cuadrado soporta unos **390 kg**. **Confianza: 0,95.**
+
+![A qué profundidad está el Titanic](figs/profundidad_titanic.png)
+*El Titanic a ~3.800 m comparado con las zonas de luz del océano y con otros pecios de esta serie. Ilustración propia.*
 
 ---
 
@@ -551,7 +560,16 @@ En agosto de 2026, RMST pidió permiso para **subastar ~100 objetos** (joyas, cu
 
 ---
 
-## 18. Limitaciones del estudio
+## 18. Metodología, límites y nivel de confianza
+
+**Cómo se ha hecho:**
+
+1. Se ha dividido el tema en partes (una por sección) y cada parte se ha investigado por separado.
+2. Cada dato se ha contrastado con al menos dos fuentes independientes cuando ha sido posible; las cifras que no coinciden se señalan en el texto.
+3. Cada bloque lleva un nivel de confianza (0,0–1,0). La verificación de datos y de originalidad está en la [§17](#17-verificación-de-datos-y-de-originalidad).
+4. Todo el texto es redacción propia, sin copiar párrafos de ninguna fuente. Los gráficos son propios, hechos con un script de Python ([`scripts/figuras.py`](scripts/figuras.py)).
+
+**Límites:**
 
 1. **No hay acceso a los datos brutos** del escaneo 3D (propiedad privada); se usan las conclusiones publicadas.
 2. **El estado del pecio cambia**: la última documentación amplia es de 2024. En 2025 y 2026 no ha habido expediciones grandes conocidas.
@@ -559,6 +577,25 @@ En agosto de 2026, RMST pidió permiso para **subastar ~100 objetos** (joyas, cu
 4. **Predicciones de desaparición**: muy inciertas; ningún modelo científico es concluyente.
 5. **Causas del hundimiento**: la teoría de los remaches se basa en el análisis de pocos remaches (de unos 3 millones).
 6. **Debate ético**: las conclusiones de la sección 14.5 son una opinión razonada, no un hecho.
+
+**Confianza por bloque** (el primer valor que se da en cada sección):
+
+| Bloque | Confianza |
+|---|---|
+| §1. Ficha técnica del barco | 0,95 |
+| §2. Historia: construcción y viaje inaugural | 0,85 |
+| §3. La noche del hundimiento, minuto a minuto | 0,85 |
+| §4. ¿Por qué se hundió? Análisis de causas | 0,85 |
+| §5. Consecuencias: lo que cambió en el mar | 0,95 |
+| §6. El descubrimiento del pecio (1985) | 0,95 |
+| §7. Todas las bajadas: expediciones, éxitos y fracasos | 0,85 |
+| §8. La tragedia del sumergible Titan (2023) | 0,9 |
+| §9. El escaneo 3D completo: lo que reveló el “gemelo digital” | 0,8 |
+| §10. Estado actual del Titanic (2026) | 0,6 |
+| §11. El entorno: cómo es estar a 3.800 metros | 0,95 |
+| §12. Animales, microbios y “vegetación” en el pecio | 0,99 |
+| §14. ¿Tocar el pecio? ¿Subir objetos? El gran debate | 0,99 |
+| §15. Marco legal: quién protege el Titanic | 0,85 |
 
 ---
 
@@ -629,6 +666,9 @@ Todas las imágenes se cargan desde **Wikimedia Commons**. Haz clic en cada enla
 | Reloj | [File:Titanic_watch.jpg](https://commons.wikimedia.org/wiki/File:Titanic_watch.jpg) |
 | Carbón | [File:Coal_from_the_Titanic.jpg](https://commons.wikimedia.org/wiki/File:Coal_from_the_Titanic.jpg) |
 | Campana | [File:Titanic_bell.JPG](https://commons.wikimedia.org/wiki/File:Titanic_bell.JPG) |
+| Botes frente a personas (§1) · Óscar Ramírez Martín, CC BY-SA 4.0 | [figs/botes_salvavidas.png](figs/botes_salvavidas.png) · [script](scripts/figuras.py) |
+| Cronología de las bajadas (§7) · Óscar Ramírez Martín, CC BY-SA 4.0 | [figs/cronologia_bajadas.png](figs/cronologia_bajadas.png) · [script](scripts/figuras.py) |
+| Profundidad del Titanic (§11) · Óscar Ramírez Martín, CC BY-SA 4.0 | [figs/profundidad_titanic.png](figs/profundidad_titanic.png) · [script](scripts/figuras.py) |
 
 ---
 

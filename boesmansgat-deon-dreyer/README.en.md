@@ -7,12 +7,15 @@
 > **Popular-science study** · Author: Óscar Ramírez Martín · November 2026
 > Based on cross-checked public sources and my own calculations.
 
-> 📄 **PDF version:** [Deon_Dreyer_Boesmansgat_Study.pdf](Deon_Dreyer_Boesmansgat_Study.pdf) (14 pages, for reading or printing; includes the Sheck Exley section).
+> 📄 **Full study in PDF (15 pages):** [Deon_Dreyer_Boesmansgat_Study.pdf](Deon_Dreyer_Boesmansgat_Study.pdf) · [Spanish version](Estudio_Deon_Dreyer_Boesmansgat.pdf)
 
 > ⚠️ **A note on respect.** This study is about the real deaths of two people, a 20-year-old and a 50-year-old pilot, and their families' grief. It does not link to or reproduce the footage of Dave Shaw's death and includes no photographs of the bodies. The aim is to understand **why** it happened, so that it does not happen again.
 
 > 📚 **Series of studies on diving accidents** by the same author:
-> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · **Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)** (this study) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Plura cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> [Dahab Blue Hole (Yuri Lipski, 2000)](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · **Boesmansgat (Deon Dreyer and Dave Shaw, 1994–2005)** (this study) · [Zacatón (Sheck Exley, 1994)](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [Tank Cave (Agnes Milowka, 2011)](https://github.com/Oskillar28/descubrimientos/tree/main/agnes-milowka-tank-cave) · [Plura Cave (Norway, 2014)](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu Cave (Maldives, 2026)](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+
+![Schematic section of Boesmansgat](figs_en/corte_boesmansgat.png)
+*Schematic section of Boesmansgat with the key points of 1994 and 2005. Author's own illustration (not to horizontal scale).*
 
 ---
 
@@ -36,6 +39,7 @@
 16. [Conclusions](#16-conclusions)
 17. [Methodology and confidence level](#17-methodology-limitations-and-confidence-level)
 18. [Sources](#18-sources)
+19. [Image credits](#19-image-credits)
 
 ---
 
@@ -93,6 +97,9 @@ flowchart TB
     style D fill:#f08a24,color:#000
     style B fill:#d64545,color:#fff
 ```
+
+![Documented record dives in Boesmansgat](figs_en/records.png)
+*The table above as a chart: depth reached on each record dive. Author's own illustration.*
 
 ### 2.2 History of the records
 
@@ -271,6 +278,9 @@ $$P_{\text{absolute}} \approx 0.85 + 0.098 \times \text{depth (m)}$$
 | 270 m (Deon's body) | 27.3 bar | ~260 m |
 
 *My own calculation. The pressure is slightly lower than at sea, but **decompression** is harder because of the altitude.*
+
+![Density of Dave Shaw's gas](figs_en/densidad_gas.png)
+*Density of Shaw's gas with depth: it passes the recommended maximum at around 150 m and at 264 m is ~1.6 times that maximum. Own calculation and illustration.*
 
 ### 9.2 Gas density: the factor that killed him
 
@@ -546,6 +556,18 @@ flowchart LR
 
 ---
 
-> **Licence:** original text and diagrams under **CC BY-SA 4.0**.
+## 19. Image credits
+
+No photographs are embedded in this study, and none of the victims. The figures below are my own; diagrams are Mermaid, also my own.
+
+| Image | Author | Licence | Source |
+|---|---|---|---|
+| Schematic section of the sinkhole (cover) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/corte_boesmansgat.png](figs_en/corte_boesmansgat.png) · [script](scripts/figuras.py) |
+| Record dives chart (§2.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/records.png](figs_en/records.png) · [script](scripts/figuras.py) |
+| Density of Shaw's gas (§9.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/densidad_gas.png](figs_en/densidad_gas.png) · [script](scripts/figuras.py) |
+
+---
+
+> **Licence:** original text, diagrams and figures under **CC BY-SA 4.0**.
 
 *In memory of Deon Dreyer, Dave Shaw and Eben Leyden.*

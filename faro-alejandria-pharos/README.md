@@ -1,16 +1,21 @@
-<p align="right"><a href="README.en.md">🇬🇧 English version</a></p>
-
 # 🗼 El Faro de Alejandría: de maravilla del mundo a puzle submarino
 
 ### Estudio divulgativo: la historia del Faro, cómo se cayó, todas las veces que se ha bajado a buscarlo (lo que salió bien y lo que no), cómo está hoy el yacimiento, qué vive entre sus piedras y el debate sobre qué sacar del agua y qué dejar
+
+> 🇬🇧 **[English version](README.en.md)**
+
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026
+> **Método:** contraste de fuentes (comunicados del CNRS, artículos científicos, revistas de arqueología, web oficial del Ministerio de Turismo y Antigüedades de Egipto, Wikipedia con sus referencias, prensa) + razonamiento propio. Cada bloque lleva un **nivel de confianza** (0,0–1,0). Al final hay un **glosario**, una sección de **verificación de datos y de originalidad** y otra de **limitaciones**.
+
+> 📄 **Estudio completo en PDF (24 páginas):** [Estudio_Faro_de_Alejandria.pdf](Estudio_Faro_de_Alejandria.pdf) · [versión en inglés](Lighthouse_of_Alexandria_Study.pdf)
+
+> 📚 **Serie de estudios sobre pecios y arqueología submarina** del mismo autor:
+> [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · [SS Thistlegorm (1941)](https://github.com/Oskillar28/descubrimientos/tree/main/thistlegorm-pecio-mar-rojo) · **Faro de Alejandría (Pharos)** (este estudio)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Philip_Galle_-_Lighthouse_of_Alexandria_%28Pharos_of_Alexandria%29_-_1572.jpg/960px-Philip_Galle_-_Lighthouse_of_Alexandria_%28Pharos_of_Alexandria%29_-_1572.jpg" width="760" alt="Grabado del Faro de Alejandría de Philip Galle, 1572">
   <br><sub><i>El Faro imaginado por Philip Galle en 1572, la representación moderna más antigua que se conoce. Es una interpretación artística, no un retrato fiel. Dominio público (Wikimedia Commons).</i></sub>
 </p>
-
-> **Autor:** Óscar Ramírez Martín, buceador aficionado que investiga por su cuenta · **Fecha de la investigación:** 26 de noviembre de 2026
-> **Método:** contraste de fuentes (comunicados del CNRS, artículos científicos, revistas de arqueología, web oficial del Ministerio de Turismo y Antigüedades de Egipto, Wikipedia con sus referencias, prensa) + razonamiento propio. Cada bloque lleva un **nivel de confianza** (0,0–1,0). Al final hay un **glosario**, una sección de **verificación de datos y de originalidad** y otra de **limitaciones**.
 
 ---
 
@@ -33,7 +38,7 @@
 15. [Marco legal: quién protege el Faro](#15-marco-legal-quién-protege-el-faro)
 16. [Glosario técnico](#16-glosario-técnico)
 17. [Verificación de datos y de originalidad](#17-verificación-de-datos-y-de-originalidad)
-18. [Limitaciones del estudio](#18-limitaciones-del-estudio)
+18. [Metodología, límites y nivel de confianza](#18-metodología-límites-y-nivel-de-confianza)
 19. [Fotos y vídeos](#19-fotos-y-vídeos)
 20. [Fuentes](#20-fuentes)
 21. [Créditos de las imágenes](#21-créditos-de-las-imágenes)
@@ -132,6 +137,9 @@ Una leyenda dice que los habitantes de Faros eran **saqueadores de naufragios** 
 
 🧠 **Razonamiento:** ninguna medida antigua es exacta (usaban codos y palmos de valor variable), y el Faro fue **reparado y recortado** varias veces tras los terremotos, así que cada viajero vio una torre distinta. La cifra más prudente es **“algo más de 100 m”**, más que la mayoría de edificios del mundo hasta la Edad Moderna salvo las grandes pirámides. **Confianza en “más de 100 m”: 0,8; en una cifra exacta: 0,4.**
 
+![Alturas propuestas para el Faro](figs/alturas.png)
+*Las alturas de la tabla anterior junto a tres construcciones conocidas, como referencia. Ilustración propia.*
+
 ### 4.2 Por dentro
 - **Tres cuerpos** que se estrechaban: base cuadrada con un núcleo central, cuerpo octogonal y cuerpo cilíndrico.
 - Según el viajero andalusí **Abu al‑Haggag al‑Balawi**, que lo midió en **1166**, dentro había una **rampa** tan ancha que podían cruzarse **dos jinetes**, y decenas de habitaciones.
@@ -141,6 +149,9 @@ Una leyenda dice que los habitantes de Faros eran **saqueadores de naufragios** 
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Leuchtturm_von_Alexandria.png/960px-Leuchtturm_von_Alexandria.png" width="650" alt="Reconstrucción 3D del Faro de Alejandría">
   <br><sub><i>Reconstrucción 3D del Faro (no es la del proyecto PHAROS). SciVi 3D studio, CC BY‑SA 4.0 (Wikimedia Commons).</i></sub>
 </p>
+
+![Esquema de los tres cuerpos del Faro](figs/esquema_torre.png)
+*Los tres cuerpos descritos por las fuentes, con la altura del modelo de PHAROS (2026). Las proporciones de cada cuerpo son ilustrativas. Ilustración propia.*
 
 ### 4.3 La luz
 - De noche se encendía un **fuego** en lo alto. Las fuentes medievales hablan también de un **espejo** que reflejaba el sol de día.
@@ -228,6 +239,9 @@ El historiador árabe **al‑Masudi** (siglo X) cuenta que el Imperio bizantino 
 
 ### 6.3 La ciudadela de Qaitbay
 En **1477**, el sultán mameluco **al‑Ashraf Qaitbay** levantó una fortaleza en el lugar para defender Alejandría de los otomanos. Usó **la plataforma y piedras del Faro**. Lo que no aprovechó, que había caído al mar, se quedó allí. **Gracias a eso, hoy sabemos dónde buscar.** **Confianza: 0,9.**
+
+![Cronología del Faro](figs/cronologia.png)
+*Del Faro terminado hacia el 280 a. C. a la retirada de bloques en 2025 (sin escala de tiempo). Ilustración propia.*
 
 ---
 
@@ -609,7 +623,16 @@ La Ley 117/1983 la cito de conocimiento general, sin haber leído el texto compl
 
 ---
 
-## 18. Limitaciones del estudio
+## 18. Metodología, límites y nivel de confianza
+
+**Cómo se ha hecho:**
+
+1. Se ha dividido el tema en partes (una por sección) y cada parte se ha investigado por separado.
+2. Cada dato se ha contrastado con al menos dos fuentes independientes cuando ha sido posible; las cifras que no coinciden se señalan en el texto.
+3. Cada bloque lleva un nivel de confianza (0,0–1,0). La verificación de datos y de originalidad está en la [§17](#17-verificación-de-datos-y-de-originalidad).
+4. Todo el texto es redacción propia, sin copiar párrafos de ninguna fuente. Los gráficos son propios, hechos con un script de Python ([`scripts/figuras.py`](scripts/figuras.py)).
+
+**Límites:**
 
 1. **No he buceado en el sitio:** todo sale de fuentes publicadas.
 2. **Los datos completos de PHAROS no son públicos:** solo hay comunicados, prensa y documentales. Faltan las publicaciones científicas finales.
@@ -620,8 +643,27 @@ La Ley 117/1983 la cito de conocimiento general, sin haber leído el texto compl
 7. **El debate ético** de la sección 14 es una opinión razonada, no un hecho.
 8. **La situación legal y los proyectos** (museo submarino) pueden haber cambiado después de noviembre de 2026.
 
----
+**Confianza por bloque** (el primer valor que se da en cada sección):
 
+| Bloque | Confianza |
+|---|---|
+| §1. Ficha técnica | 0,85 |
+| §2. Por qué hacía falta un faro: Alejandría y la isla de Faros | 0,85 |
+| §3. La construcción: quién, cuándo y cuánto costó | 0,8 |
+| §4. Cómo era: altura, pisos, luz y estatuas | 0,8 |
+| §5. 1.600 años de vida: el Faro en la historia | 0,6 |
+| §6. La caída: terremotos, leyendas y la ciudadela de Qaitbay | 0,8 |
+| §7. Todas las bajadas: exploraciones, éxitos y fracasos | 0,8 |
+| §8. El proyecto PHAROS y el “gemelo digital” (2022–2026) | 0,85 |
+| §9. Estado actual del yacimiento (2026) | 0,5 |
+| §10. El entorno: cómo es bucear a 2–9 metros en Alejandría | 0,8 |
+| §11. Animales y “vegetación” entre las piedras del Faro | 0,9 |
+| §12. Qué hay en el fondo: los objetos del yacimiento | 0,7 |
+| §13. Lo que ya se ha subido a la superficie | 0,75 |
+| §14. ¿Tocar el yacimiento? ¿Subir objetos? El gran debate | 0,8 |
+| §15. Marco legal: quién protege el Faro | 0,9 |
+
+---
 
 ## 19. Fotos y vídeos
 
@@ -728,6 +770,9 @@ Todas las fotos se cargan desde **Wikimedia Commons**; las miniaturas de los ví
 | *Brachidontes pharaonis* | Manuel Caballer (MNHN) | CC BY 4.0 | [Ficha](https://commons.wikimedia.org/wiki/File:Brachidontes_pharaonis_(MNHN-IM-2000-33997)_001.jpeg) |
 | *Siganus rivulatus* | Roberto Pillon | CC BY 3.0 | [Ficha](https://commons.wikimedia.org/wiki/File:Siganus_rivulatus.jpg) |
 | *Pterois miles* | Vasilis Andreou | CC BY‑SA 4.0 | [Ficha](https://commons.wikimedia.org/wiki/File:Pterois_miles_2.jpg) |
+| Alturas propuestas (§4.1) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/alturas.png](figs/alturas.png) · [script](scripts/figuras.py) |
+| Esquema de los tres cuerpos (§4.2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/esquema_torre.png](figs/esquema_torre.png) · [script](scripts/figuras.py) |
+| Cronología (§5–7) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs/cronologia.png](figs/cronologia.png) · [script](scripts/figuras.py) |
 
 ---
 

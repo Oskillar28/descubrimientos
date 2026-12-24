@@ -7,12 +7,16 @@
 > **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver who researches · November 2026
 > I am not an archaeologist or a marine biologist. This work brings together cross-checked public sources (scientific papers, diving press, Wikipedia and project websites), my own calculations with standard formulas and step-by-step reasoning. For each point I state what is confirmed and with what confidence (0–1).
 
+> 📄 **Full study in PDF (22 pages):** [SS_Thistlegorm_Study.pdf](SS_Thistlegorm_Study.pdf) · [Spanish version](Estudio_SS_Thistlegorm.pdf)
+
 > ⚠️ **A note of respect.** The Thistlegorm is the grave of **nine men** who died on 6 October 1941. This study does not encourage anyone to touch or take anything from the wreck.
 
-> 🎬 **Video of the study in English (8 min):** [oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/en.html](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/en.html) · [Spanish version (7 min)](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/)
+> 🎬 **Video summary (8 min):** click the image to watch it in your browser · [download MP4](video/Thistlegorm_GitHub_EN.mp4) · [Spanish version](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/video/)
+>
+> [![Watch the video summary of the study](video/portada_en.jpg)](https://oskillar28.github.io/descubrimientos/thistlegorm-pecio-mar-rojo/video/#en)
 
-> 📚 **Series of studies on wrecks and diving accidents** by the same author:
-> [RMS Titanic](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [Britannic (Carl Spencer, 2009)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · **SS Thistlegorm** (this study) · [Blue Hole, Dahab](https://github.com/Oskillar28/descubrimientos/tree/main/blue-hole-dahab-yuri-lipski) · [Boesmansgat](https://github.com/Oskillar28/descubrimientos/tree/main/boesmansgat-deon-dreyer) · [Zacatón](https://github.com/Oskillar28/descubrimientos/tree/main/zacaton-cenote-mexico) · [Plura cave](https://github.com/Oskillar28/descubrimientos/tree/main/plura-cueva-noruega) · [Vaavu cave](https://github.com/Oskillar28/descubrimientos/tree/main/cueva-vaavu-maldivas)
+> 📚 **Series of studies on shipwrecks and underwater archaeology** by the same author:
+> [RMS Titanic (1912)](https://github.com/Oskillar28/descubrimientos/tree/main/titanic-pecio-historia) · [HMHS Britannic (1916)](https://github.com/Oskillar28/descubrimientos/tree/main/britannic-carl-spencer) · **SS Thistlegorm (1941)** (this study) · [Lighthouse of Alexandria (Pharos)](https://github.com/Oskillar28/descubrimientos/tree/main/faro-alejandria-pharos)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Pecio_SS_Thistlegorm%2C_mar_Rojo%2C_Egipto%2C_2022-03-29%2C_DD_01.jpg/1280px-Pecio_SS_Thistlegorm%2C_mar_Rojo%2C_Egipto%2C_2022-03-29%2C_DD_01.jpg" width="760" alt="The SS Thistlegorm wreck in 2022">
@@ -45,6 +49,7 @@
 20. [Conclusions](#20-conclusions)
 21. [Method, limits and originality check](#21-method-limits-and-originality-check)
 22. [Sources](#22-sources)
+23. [Image credits](#23-image-credits)
 
 ---
 
@@ -96,6 +101,9 @@
 ### 2.2 Earlier voyages
 
 Before her last voyage she made **three** trips: to the **United States** (steel rails and aircraft parts), to **Argentina** (grain) and to the **West Indies** (rum). Divernet gives another order (Africa and India). All sources agree she did **not** sink on her maiden voyage, as dive briefings sometimes say. Before her final departure she spent about two months under repair on the Clyde (Glasgow).
+
+![Schematic profile of the Thistlegorm](figs_en/perfil_pecio.png)
+*Schematic profile of the wreck with the holds, the explosion area and the depths. Approximate proportions. Author's own illustration.*
 
 ---
 
@@ -273,6 +281,9 @@ Shells, ammunition boxes, cordite and the ship's two guns are still on the wreck
 
 > 🧠 **Conclusion:** the most reasonable statement is **between one and several million dives** since 1992. *Confidence in the order of magnitude: 0.6; in an exact figure: 0.1.*
 
+![Estimated divers since 1992](figs_en/estimacion_buceadores.png)
+*The three scenarios in the table above as a chart. An own estimate, not a count. Author's own illustration.*
+
 ---
 
 ## 9. Scientific expeditions: what worked and what did not
@@ -440,6 +451,9 @@ The key data come from the paper by **Simon Brown and Jon Henderson** (*Heritage
 | **Starboard machine gun** | Its mounting rotated **~90°** |
 | **Hold 1** | **Almost unchanged**: the most stable part of the ship |
 | **Stern** | Displaced ~7 m since the sinking; part of hold 5 peeled back over the superstructure |
+
+![Debris field and propeller shaft, 2017–2022](figs_en/deterioro.png)
+*Two of the measurements in the table above: the debris field has doubled and the propeller shaft has lost ~59 % of its section. Data from Brown and Henderson (2025); author's own illustration.*
 
 ### 13.1 The causes
 
@@ -778,6 +792,18 @@ There are more than 70 files when searching "Thistlegorm" on [Wikimedia Commons]
 
 - Cousteau, J.-Y. (1963). *The Living Sea*. Harper & Row.
 - Henderson, J., Mustard, A., Brown, S. & Postons, M. (2021). *Diving the Thistlegorm*. Dived Up.
+
+---
+
+## 23. Image credits
+
+Photographs come from **Wikimedia Commons** (with some copies in `fotos/`): their author and licence are given in each caption and in the photos and videos section. The video covers and the charts below are my own.
+
+| Image | Author | Licence | Source |
+|---|---|---|---|
+| Schematic profile of the wreck (§2) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/perfil_pecio.png](figs_en/perfil_pecio.png) · [script](scripts/figuras.py) |
+| Divers estimate (§8.1) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/estimacion_buceadores.png](figs_en/estimacion_buceadores.png) · [script](scripts/figuras.py) |
+| Deterioration measurements (§13) | Óscar Ramírez Martín | CC BY-SA 4.0 | [figs_en/deterioro.png](figs_en/deterioro.png) · [script](scripts/figuras.py) |
 
 ---
 
