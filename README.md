@@ -2,6 +2,8 @@
 
 > Índice de mis estudios divulgativos sobre el mar: pecios, cuevas sumergidas, accidentes de buceo y la vida en las profundidades.
 > *Index of my science-communication studies about the sea: shipwrecks, underwater caves, diving accidents and deep-sea life.* 🇬🇧 [English below](#-english)
+>
+> 🗓️ Última actualización: diciembre de 2026 · *Last updated: December 2026*
 
 Soy **Óscar Ramírez** ([@Oskillar28](https://github.com/Oskillar28)), buceador aficionado que investiga y escribe sobre lo que le apasiona. No soy experto: cada estudio cita sus fuentes, y lo que no está confirmado se presenta como hipótesis. Fotos de mis inmersiones en Instagram: [@oskillar28](https://instagram.com/oskillar28).
 
