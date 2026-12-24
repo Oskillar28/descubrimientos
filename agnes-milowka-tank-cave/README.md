@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín (buceador aficionado que investiga) · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín (buceador aficionado que investiga) · Noviembre 2026 · Actualizado: diciembre de 2026
 > Elaborado a partir de fuentes públicas contrastadas y de cálculos propios.
 
 > 📄 **Estudio completo en PDF (17 páginas):** [Estudio_Agnes_Milowka_Tank_Cave.pdf](Estudio_Agnes_Milowka_Tank_Cave.pdf) · [versión en inglés](Agnes_Milowka_Tank_Cave_Study.pdf)

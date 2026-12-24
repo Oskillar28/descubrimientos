@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín (amateur diver who researches) · November 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín (amateur diver who researches) · November 2026 · Updated: December 2026
 > Based on cross-checked public sources and my own calculations.
 
 > 📄 **Full study in PDF (15 pages):** [Agnes_Milowka_Tank_Cave_Study.pdf](Agnes_Milowka_Tank_Cave_Study.pdf) · [Spanish version](Estudio_Agnes_Milowka_Tank_Cave.pdf)
