@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · November 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver doing his own research · November 2026 · Updated: December 2026
 > **Method:** cross-checking primary sources (official reports, scientific papers, Wikipedia and its references, reputable press) + my own reasoning. Each block carries a **confidence level** (0.0–1.0), and at the end there are sections on **limitations** and **originality checks**.
 
 > 📄 **Full study in PDF (20 pages):** [RMS_Titanic_Study.pdf](RMS_Titanic_Study.pdf) · [Spanish version](Estudio_RMS_Titanic.pdf)

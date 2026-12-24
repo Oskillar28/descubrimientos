@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026 · Actualizado: diciembre de 2026
 > **Método:** contraste de fuentes primarias (informes oficiales, artículos científicos, Wikipedia con sus referencias, prensa de referencia) + razonamiento propio. Cada bloque lleva un **nivel de confianza** (0,0–1,0) y al final hay una sección de **limitaciones** y otra de **verificación de originalidad**.
 
 > 📄 **Estudio completo en PDF (20 páginas):** [Estudio_RMS_Titanic.pdf](Estudio_RMS_Titanic.pdf) · [versión en inglés](RMS_Titanic_Study.pdf)
