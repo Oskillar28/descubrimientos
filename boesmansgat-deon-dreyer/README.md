@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín · Noviembre 2026 · Actualizado: diciembre de 2026
 > Elaborado a partir de fuentes públicas contrastadas y de cálculos propios.
 
 > 📄 **Estudio completo en PDF (15 páginas):** [Estudio_Deon_Dreyer_Boesmansgat.pdf](Estudio_Deon_Dreyer_Boesmansgat.pdf) · [versión en inglés](Deon_Dreyer_Boesmansgat_Study.pdf)

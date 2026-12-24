@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en español](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín · November 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín · November 2026 · Updated: December 2026
 > Based on cross-checked public sources and my own calculations.
 
 > 📄 **Full study in PDF (15 pages):** [Deon_Dreyer_Boesmansgat_Study.pdf](Deon_Dreyer_Boesmansgat_Study.pdf) · [Spanish version](Estudio_Deon_Dreyer_Boesmansgat.pdf)
