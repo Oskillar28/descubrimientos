@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver who researches · November 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín, amateur diver who researches · November 2026 · Updated: December 2026
 > I am not an archaeologist or a marine biologist. This work brings together cross-checked public sources (scientific papers, diving press, Wikipedia and project websites), my own calculations with standard formulas and step-by-step reasoning. For each point I state what is confirmed and with what confidence (0–1).
 
 > 📄 **Full study in PDF (22 pages):** [SS_Thistlegorm_Study.pdf](SS_Thistlegorm_Study.pdf) · [Spanish version](Estudio_SS_Thistlegorm.pdf)

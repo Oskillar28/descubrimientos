@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga · Noviembre 2026 · Actualizado: diciembre de 2026
 > No soy arqueólogo ni biólogo marino. Este trabajo reúne fuentes públicas contrastadas (artículos científicos, prensa de buceo, Wikipedia y webs de proyectos), cálculos propios con fórmulas estándar y un razonamiento por partes. En cada punto indico qué está confirmado y con qué confianza (0–1).
 
 > 📄 **Estudio completo en PDF (23 páginas):** [Estudio_SS_Thistlegorm.pdf](Estudio_SS_Thistlegorm.pdf) · [versión en inglés](SS_Thistlegorm_Study.pdf)
