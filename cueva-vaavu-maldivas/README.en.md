@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en español](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín, a recreational diver researching the case · October 2026 (revised November 2026)
+> **Popular-science study** · Author: Óscar Ramírez Martín, a recreational diver researching the case · October 2026 (revised November 2026) · Updated: December 2026
 > I am not an expert in technical or cave diving. This work brings together cross-checked public sources and my own calculations using standard formulas, and states at each point what is confirmed and what is not.
 
 > 📄 **Full study in PDF (24 pages):** [Study_Vaavu_Cave_Maldives.pdf](Study_Vaavu_Cave_Maldives.pdf) · [Spanish version](Estudio_Cueva_Vaavu_Maldivas.pdf)

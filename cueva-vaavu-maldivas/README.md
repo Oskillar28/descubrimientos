@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Octubre 2026 (revisado en noviembre de 2026)
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Octubre 2026 (revisado en noviembre de 2026) · Actualizado: diciembre de 2026
 > No soy experto en buceo técnico ni en cuevas. Este trabajo reúne fuentes públicas contrastadas y cálculos propios con fórmulas estándar, y señala en cada punto qué está confirmado y qué no.
 
 > 📄 **Estudio completo en PDF (24 páginas):** [Estudio_Cueva_Vaavu_Maldivas.pdf](Estudio_Cueva_Vaavu_Maldivas.pdf) · [versión en inglés](Study_Vaavu_Cave_Maldives.pdf)
