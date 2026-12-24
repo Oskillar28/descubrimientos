@@ -4,7 +4,7 @@
 
 > 🇪🇸 **[Versión en castellano](README.md)**
 
-> **Popular-science study** · Author: Óscar Ramírez Martín, an amateur diver researching the case · November 2026
+> **Popular-science study** · Author: Óscar Ramírez Martín, an amateur diver researching the case · November 2026 · Updated: December 2026
 > I am not an expert in technical diving or deep wrecks. This work brings together cross-checked public sources and my own calculations with standard formulas, and says at each point what is confirmed and what is not.
 
 > 📄 **Full study in PDF (19 pages):** [Britannic_Carl_Spencer_Study.pdf](Britannic_Carl_Spencer_Study.pdf) · [Spanish version](Estudio_Britannic_Carl_Spencer.pdf)

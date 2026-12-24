@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Noviembre 2026 · Actualizado: diciembre de 2026
 > No soy experto en buceo técnico ni en pecios profundos. Este trabajo reúne fuentes públicas contrastadas y cálculos propios con fórmulas estándar, y señala en cada punto qué está confirmado y qué no.
 
 > 📄 **Estudio completo en PDF (20 páginas):** [Estudio_Britannic_Carl_Spencer.pdf](Estudio_Britannic_Carl_Spencer.pdf) · [versión en inglés](Britannic_Carl_Spencer_Study.pdf)
