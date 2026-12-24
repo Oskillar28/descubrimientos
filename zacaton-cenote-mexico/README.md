@@ -4,7 +4,7 @@
 
 > 🇬🇧 **[English version](README.en.md)**
 
-> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Noviembre 2026
+> **Estudio divulgativo** · Autor: Óscar Ramírez Martín, buceador aficionado que investiga el caso · Noviembre 2026 · Actualizado: diciembre de 2026
 > No soy experto en buceo técnico ni en cuevas. Este trabajo reúne fuentes públicas contrastadas y cálculos propios con fórmulas estándar, y señala en cada punto qué está confirmado y qué no.
 
 > 📄 **Estudio completo en PDF (16 páginas):** [Estudio_Zacaton_Sheck_Exley.pdf](Estudio_Zacaton_Sheck_Exley.pdf) · [versión en inglés](Zacaton_Sheck_Exley_Study.pdf)
